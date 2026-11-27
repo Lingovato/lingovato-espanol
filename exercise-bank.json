@@ -1,0 +1,4838 @@
+{
+  "A1": {
+    "vocab": [
+      {
+        "es": "hola",
+        "ar": "مرحباً"
+      },
+      {
+        "es": "adiós",
+        "ar": "وداعاً"
+      },
+      {
+        "es": "gracias",
+        "ar": "شكراً"
+      },
+      {
+        "es": "perdón",
+        "ar": "عذراً"
+      },
+      {
+        "es": "nombre",
+        "ar": "اسم"
+      },
+      {
+        "es": "apellido",
+        "ar": "اسم العائلة"
+      },
+      {
+        "es": "país",
+        "ar": "بلد"
+      },
+      {
+        "es": "ciudad",
+        "ar": "مدينة"
+      },
+      {
+        "es": "idioma",
+        "ar": "لغة"
+      },
+      {
+        "es": "número",
+        "ar": "رقم"
+      },
+      {
+        "es": "madre",
+        "ar": "أم"
+      },
+      {
+        "es": "padre",
+        "ar": "أب"
+      },
+      {
+        "es": "hermano",
+        "ar": "أخ"
+      },
+      {
+        "es": "hermana",
+        "ar": "أخت"
+      },
+      {
+        "es": "hijo",
+        "ar": "ابن"
+      },
+      {
+        "es": "hija",
+        "ar": "ابنة"
+      },
+      {
+        "es": "abuela",
+        "ar": "جدة"
+      },
+      {
+        "es": "abuelo",
+        "ar": "جد"
+      },
+      {
+        "es": "amigo",
+        "ar": "صديق"
+      },
+      {
+        "es": "familia",
+        "ar": "عائلة"
+      },
+      {
+        "es": "casa",
+        "ar": "منزل"
+      },
+      {
+        "es": "puerta",
+        "ar": "باب"
+      },
+      {
+        "es": "ventana",
+        "ar": "نافذة"
+      },
+      {
+        "es": "mesa",
+        "ar": "طاولة"
+      },
+      {
+        "es": "silla",
+        "ar": "كرسي"
+      },
+      {
+        "es": "cama",
+        "ar": "سرير"
+      },
+      {
+        "es": "cocina",
+        "ar": "مطبخ"
+      },
+      {
+        "es": "baño",
+        "ar": "حمام"
+      },
+      {
+        "es": "habitación",
+        "ar": "غرفة"
+      },
+      {
+        "es": "llave",
+        "ar": "مفتاح"
+      },
+      {
+        "es": "agua",
+        "ar": "ماء"
+      },
+      {
+        "es": "pan",
+        "ar": "خبز"
+      },
+      {
+        "es": "leche",
+        "ar": "حليب"
+      },
+      {
+        "es": "café",
+        "ar": "قهوة"
+      },
+      {
+        "es": "té",
+        "ar": "شاي"
+      },
+      {
+        "es": "arroz",
+        "ar": "أرز"
+      },
+      {
+        "es": "pollo",
+        "ar": "دجاج"
+      },
+      {
+        "es": "manzana",
+        "ar": "تفاحة"
+      },
+      {
+        "es": "queso",
+        "ar": "جبن"
+      },
+      {
+        "es": "huevo",
+        "ar": "بيضة"
+      },
+      {
+        "es": "camisa",
+        "ar": "قميص"
+      },
+      {
+        "es": "pantalón",
+        "ar": "بنطال"
+      },
+      {
+        "es": "zapato",
+        "ar": "حذاء"
+      },
+      {
+        "es": "vestido",
+        "ar": "فستان"
+      },
+      {
+        "es": "falda",
+        "ar": "تنورة"
+      },
+      {
+        "es": "abrigo",
+        "ar": "معطف"
+      },
+      {
+        "es": "sombrero",
+        "ar": "قبعة"
+      },
+      {
+        "es": "calcetín",
+        "ar": "جورب"
+      },
+      {
+        "es": "bolso",
+        "ar": "حقيبة يد"
+      },
+      {
+        "es": "cinturón",
+        "ar": "حزام"
+      },
+      {
+        "es": "calle",
+        "ar": "شارع"
+      },
+      {
+        "es": "plaza",
+        "ar": "ساحة"
+      },
+      {
+        "es": "escuela",
+        "ar": "مدرسة"
+      },
+      {
+        "es": "hospital",
+        "ar": "مستشفى"
+      },
+      {
+        "es": "parque",
+        "ar": "حديقة عامة"
+      },
+      {
+        "es": "banco",
+        "ar": "بنك"
+      },
+      {
+        "es": "tienda",
+        "ar": "متجر"
+      },
+      {
+        "es": "estación",
+        "ar": "محطة"
+      },
+      {
+        "es": "autobús",
+        "ar": "حافلة"
+      },
+      {
+        "es": "tren",
+        "ar": "قطار"
+      },
+      {
+        "es": "lunes",
+        "ar": "الاثنين"
+      },
+      {
+        "es": "martes",
+        "ar": "الثلاثاء"
+      },
+      {
+        "es": "miércoles",
+        "ar": "الأربعاء"
+      },
+      {
+        "es": "jueves",
+        "ar": "الخميس"
+      },
+      {
+        "es": "viernes",
+        "ar": "الجمعة"
+      },
+      {
+        "es": "sábado",
+        "ar": "السبت"
+      },
+      {
+        "es": "domingo",
+        "ar": "الأحد"
+      },
+      {
+        "es": "mañana",
+        "ar": "صباح"
+      },
+      {
+        "es": "hoy",
+        "ar": "اليوم"
+      },
+      {
+        "es": "ayer",
+        "ar": "أمس"
+      },
+      {
+        "es": "rojo",
+        "ar": "أحمر"
+      },
+      {
+        "es": "azul",
+        "ar": "أزرق"
+      },
+      {
+        "es": "verde",
+        "ar": "أخضر"
+      },
+      {
+        "es": "blanco",
+        "ar": "أبيض"
+      },
+      {
+        "es": "negro",
+        "ar": "أسود"
+      },
+      {
+        "es": "amarillo",
+        "ar": "أصفر"
+      },
+      {
+        "es": "grande",
+        "ar": "كبير"
+      },
+      {
+        "es": "pequeño",
+        "ar": "صغير"
+      },
+      {
+        "es": "frío",
+        "ar": "بارد"
+      },
+      {
+        "es": "caliente",
+        "ar": "ساخن"
+      },
+      {
+        "es": "leer",
+        "ar": "يقرأ"
+      },
+      {
+        "es": "escribir",
+        "ar": "يكتب"
+      },
+      {
+        "es": "comer",
+        "ar": "يأكل"
+      },
+      {
+        "es": "beber",
+        "ar": "يشرب"
+      },
+      {
+        "es": "dormir",
+        "ar": "ينام"
+      },
+      {
+        "es": "hablar",
+        "ar": "يتحدث"
+      },
+      {
+        "es": "vivir",
+        "ar": "يعيش"
+      },
+      {
+        "es": "trabajar",
+        "ar": "يعمل"
+      },
+      {
+        "es": "estudiar",
+        "ar": "يدرس"
+      },
+      {
+        "es": "comprar",
+        "ar": "يشتري"
+      },
+      {
+        "es": "cabeza",
+        "ar": "رأس"
+      },
+      {
+        "es": "mano",
+        "ar": "يد"
+      },
+      {
+        "es": "ojo",
+        "ar": "عين"
+      },
+      {
+        "es": "pierna",
+        "ar": "ساق"
+      },
+      {
+        "es": "boca",
+        "ar": "فم"
+      },
+      {
+        "es": "nariz",
+        "ar": "أنف"
+      },
+      {
+        "es": "oreja",
+        "ar": "أذن"
+      },
+      {
+        "es": "pie",
+        "ar": "قدم"
+      },
+      {
+        "es": "brazo",
+        "ar": "ذراع"
+      },
+      {
+        "es": "diente",
+        "ar": "سن"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "التعارف",
+        "prompt": "Me llamo Ana. ¿Cómo te llamas?"
+      },
+      {
+        "topic": "التعارف",
+        "prompt": "¿De dónde eres?"
+      },
+      {
+        "topic": "التعارف",
+        "prompt": "¿En qué ciudad vives?"
+      },
+      {
+        "topic": "التعارف",
+        "prompt": "¿Cuántos años tienes?"
+      },
+      {
+        "topic": "التعارف",
+        "prompt": "¿Qué idiomas hablas?"
+      },
+      {
+        "topic": "التعارف",
+        "prompt": "¿Cuál es tu número de teléfono?"
+      },
+      {
+        "topic": "التعارف",
+        "prompt": "¿Cómo se escribe tu apellido?"
+      },
+      {
+        "topic": "التعارف",
+        "prompt": "Soy nuevo en clase. Salúdame."
+      },
+      {
+        "topic": "التعارف",
+        "prompt": "Nos vemos mañana. Despídete de mí."
+      },
+      {
+        "topic": "التعارف",
+        "prompt": "Te presento a Pablo. ¿Qué le dices?"
+      },
+      {
+        "topic": "الأسرة",
+        "prompt": "¿Cuántos hermanos tienes?"
+      },
+      {
+        "topic": "الأسرة",
+        "prompt": "¿Cómo se llama tu madre?"
+      },
+      {
+        "topic": "الأسرة",
+        "prompt": "¿Cuántas personas hay en tu familia?"
+      },
+      {
+        "topic": "الأسرة",
+        "prompt": "¿Dónde vive tu abuelo?"
+      },
+      {
+        "topic": "الأسرة",
+        "prompt": "¿Tienes hijos?"
+      },
+      {
+        "topic": "الأسرة",
+        "prompt": "¿Quién es tu mejor amigo?"
+      },
+      {
+        "topic": "الأسرة",
+        "prompt": "¿Tu hermana estudia o trabaja?"
+      },
+      {
+        "topic": "الأسرة",
+        "prompt": "¿Cómo es tu padre?"
+      },
+      {
+        "topic": "الأسرة",
+        "prompt": "¿Vives con tu familia?"
+      },
+      {
+        "topic": "الأسرة",
+        "prompt": "Muéstrame una foto de tu familia y presenta a una persona."
+      },
+      {
+        "topic": "المنزل",
+        "prompt": "¿Cómo es tu casa?"
+      },
+      {
+        "topic": "المنزل",
+        "prompt": "¿Cuántas habitaciones tiene?"
+      },
+      {
+        "topic": "المنزل",
+        "prompt": "¿Dónde está el baño?"
+      },
+      {
+        "topic": "المنزل",
+        "prompt": "¿Qué hay en tu cocina?"
+      },
+      {
+        "topic": "المنزل",
+        "prompt": "¿De qué color es tu puerta?"
+      },
+      {
+        "topic": "المنزل",
+        "prompt": "No encuentro mi llave. Pídeme ayuda."
+      },
+      {
+        "topic": "المنزل",
+        "prompt": "¿Tienes una mesa en tu habitación?"
+      },
+      {
+        "topic": "المنزل",
+        "prompt": "¿Dónde está la silla?"
+      },
+      {
+        "topic": "المنزل",
+        "prompt": "¿Tu cama es grande o pequeña?"
+      },
+      {
+        "topic": "المنزل",
+        "prompt": "Invítame a entrar en tu casa."
+      },
+      {
+        "topic": "الطعام",
+        "prompt": "¿Qué desayunas?"
+      },
+      {
+        "topic": "الطعام",
+        "prompt": "¿Prefieres té o café?"
+      },
+      {
+        "topic": "الطعام",
+        "prompt": "¿Qué quieres beber?"
+      },
+      {
+        "topic": "الطعام",
+        "prompt": "¿Te gusta el queso?"
+      },
+      {
+        "topic": "الطعام",
+        "prompt": "¿Qué comes por la noche?"
+      },
+      {
+        "topic": "الطعام",
+        "prompt": "No hay pan. Pide una alternativa."
+      },
+      {
+        "topic": "الطعام",
+        "prompt": "¿Cuántas manzanas quieres?"
+      },
+      {
+        "topic": "الطعام",
+        "prompt": "Soy camarero. Pide agua."
+      },
+      {
+        "topic": "الطعام",
+        "prompt": "¿Quieres arroz con pollo?"
+      },
+      {
+        "topic": "الطعام",
+        "prompt": "Pide la cuenta en un café."
+      },
+      {
+        "topic": "التسوق",
+        "prompt": "¿Qué talla usas?"
+      },
+      {
+        "topic": "التسوق",
+        "prompt": "¿De qué color quieres la camiseta?"
+      },
+      {
+        "topic": "التسوق",
+        "prompt": "Esta chaqueta cuesta treinta euros. Pregunta por el precio de otra."
+      },
+      {
+        "topic": "التسوق",
+        "prompt": "¿Quieres pagar con tarjeta o en efectivo?"
+      },
+      {
+        "topic": "التسوق",
+        "prompt": "¿Qué zapatos te gustan?"
+      },
+      {
+        "topic": "التسوق",
+        "prompt": "¿Necesitas una bolsa?"
+      },
+      {
+        "topic": "التسوق",
+        "prompt": "Pide ver un vestido azul."
+      },
+      {
+        "topic": "التسوق",
+        "prompt": "¿Cuánto dinero tienes?"
+      },
+      {
+        "topic": "التسوق",
+        "prompt": "Di que el pantalón es demasiado grande."
+      },
+      {
+        "topic": "التسوق",
+        "prompt": "Agradece al vendedor y despídete."
+      },
+      {
+        "topic": "المدينة",
+        "prompt": "¿Dónde está la farmacia?"
+      },
+      {
+        "topic": "المدينة",
+        "prompt": "¿Cómo vas a la escuela?"
+      },
+      {
+        "topic": "المدينة",
+        "prompt": "¿Hay un parque cerca de tu casa?"
+      },
+      {
+        "topic": "المدينة",
+        "prompt": "¿Dónde compras la comida?"
+      },
+      {
+        "topic": "المدينة",
+        "prompt": "Pregunta por la estación de tren."
+      },
+      {
+        "topic": "المدينة",
+        "prompt": "¿Vas al trabajo en autobús?"
+      },
+      {
+        "topic": "المدينة",
+        "prompt": "¿Está lejos el banco?"
+      },
+      {
+        "topic": "المدينة",
+        "prompt": "Pide una dirección en la calle."
+      },
+      {
+        "topic": "المدينة",
+        "prompt": "¿A qué hora abre la tienda?"
+      },
+      {
+        "topic": "المدينة",
+        "prompt": "Di dónde está el hospital en relación con la plaza."
+      },
+      {
+        "topic": "الوقت",
+        "prompt": "¿Qué día es hoy?"
+      },
+      {
+        "topic": "الوقت",
+        "prompt": "¿Te levantas temprano los sábados?"
+      },
+      {
+        "topic": "الوقت",
+        "prompt": "¿Cuándo es tu cumpleaños?"
+      },
+      {
+        "topic": "الوقت",
+        "prompt": "¿Qué haces los lunes?"
+      },
+      {
+        "topic": "الوقت",
+        "prompt": "¿A qué hora comes?"
+      },
+      {
+        "topic": "الوقت",
+        "prompt": "Pregunta la hora a un desconocido."
+      },
+      {
+        "topic": "الوقت",
+        "prompt": "¿Trabajas los domingos?"
+      },
+      {
+        "topic": "الوقت",
+        "prompt": "¿Cuándo tienes clase de español?"
+      },
+      {
+        "topic": "الوقت",
+        "prompt": "Di a qué hora sale el tren."
+      },
+      {
+        "topic": "الوقت",
+        "prompt": "Propón quedar el sábado a las cinco."
+      },
+      {
+        "topic": "الروتين والهوايات",
+        "prompt": "¿Qué haces después del trabajo?"
+      },
+      {
+        "topic": "الروتين والهوايات",
+        "prompt": "¿Lees libros?"
+      },
+      {
+        "topic": "الروتين والهوايات",
+        "prompt": "¿Qué música te gusta?"
+      },
+      {
+        "topic": "الروتين والهوايات",
+        "prompt": "¿Dónde estudias español?"
+      },
+      {
+        "topic": "الروتين والهوايات",
+        "prompt": "¿A qué hora te acuestas?"
+      },
+      {
+        "topic": "الروتين والهوايات",
+        "prompt": "¿Qué deporte practicas?"
+      },
+      {
+        "topic": "الروتين والهوايات",
+        "prompt": "¿Ves la televisión por la tarde?"
+      },
+      {
+        "topic": "الروتين والهوايات",
+        "prompt": "¿Qué haces con tus amigos?"
+      },
+      {
+        "topic": "الروتين والهوايات",
+        "prompt": "¿Tienes un animal en casa?"
+      },
+      {
+        "topic": "الروتين والهوايات",
+        "prompt": "Pregunta a un compañero qué hace en su tiempo libre."
+      },
+      {
+        "topic": "الصحة والطقس",
+        "prompt": "¿Cómo estás hoy?"
+      },
+      {
+        "topic": "الصحة والطقس",
+        "prompt": "¿Te duele algo?"
+      },
+      {
+        "topic": "الصحة والطقس",
+        "prompt": "¿Hace frío en tu ciudad?"
+      },
+      {
+        "topic": "الصحة والطقس",
+        "prompt": "¿Qué tiempo hace hoy?"
+      },
+      {
+        "topic": "الصحة والطقس",
+        "prompt": "¿Qué ropa llevas cuando llueve?"
+      },
+      {
+        "topic": "الصحة والطقس",
+        "prompt": "Di que te duele un diente."
+      },
+      {
+        "topic": "الصحة والطقس",
+        "prompt": "Pide un vaso de agua porque tienes sed."
+      },
+      {
+        "topic": "الصحة والطقس",
+        "prompt": "¿Tienes hambre?"
+      },
+      {
+        "topic": "الصحة والطقس",
+        "prompt": "Di que necesitas descansar."
+      },
+      {
+        "topic": "الصحة والطقس",
+        "prompt": "Pide ayuda porque no te encuentras bien."
+      },
+      {
+        "topic": "السفر والتواصل",
+        "prompt": "¿Adónde quieres viajar?"
+      },
+      {
+        "topic": "السفر والتواصل",
+        "prompt": "¿Dónde está tu pasaporte?"
+      },
+      {
+        "topic": "السفر والتواصل",
+        "prompt": "Pide una habitación para una persona."
+      },
+      {
+        "topic": "السفر والتواصل",
+        "prompt": "¿Cuántos días estás aquí?"
+      },
+      {
+        "topic": "السفر والتواصل",
+        "prompt": "Pregunta si hay wifi."
+      },
+      {
+        "topic": "السفر والتواصل",
+        "prompt": "¿Qué lugar quieres visitar?"
+      },
+      {
+        "topic": "السفر والتواصل",
+        "prompt": "No entiendes una palabra. Pide que la repita."
+      },
+      {
+        "topic": "السفر والتواصل",
+        "prompt": "Pide que hablen más despacio."
+      },
+      {
+        "topic": "السفر والتواصل",
+        "prompt": "Pregunta cómo se dice una palabra en español."
+      },
+      {
+        "topic": "السفر والتواصل",
+        "prompt": "Pide permiso para hacer una foto."
+      }
+    ]
+  },
+  "A2": {
+    "vocab": [
+      {
+        "es": "reserva",
+        "ar": "حجز"
+      },
+      {
+        "es": "equipaje",
+        "ar": "أمتعة"
+      },
+      {
+        "es": "maleta",
+        "ar": "حقيبة سفر"
+      },
+      {
+        "es": "billete",
+        "ar": "تذكرة"
+      },
+      {
+        "es": "andén",
+        "ar": "رصيف القطار"
+      },
+      {
+        "es": "vuelo",
+        "ar": "رحلة جوية"
+      },
+      {
+        "es": "retraso",
+        "ar": "تأخير"
+      },
+      {
+        "es": "pasaporte",
+        "ar": "جواز سفر"
+      },
+      {
+        "es": "aduana",
+        "ar": "جمارك"
+      },
+      {
+        "es": "alojamiento",
+        "ar": "مكان إقامة"
+      },
+      {
+        "es": "receta",
+        "ar": "وصفة طبية"
+      },
+      {
+        "es": "fiebre",
+        "ar": "حمى"
+      },
+      {
+        "es": "tos",
+        "ar": "سعال"
+      },
+      {
+        "es": "mareo",
+        "ar": "دوار"
+      },
+      {
+        "es": "herida",
+        "ar": "جرح"
+      },
+      {
+        "es": "pastilla",
+        "ar": "قرص دواء"
+      },
+      {
+        "es": "cita",
+        "ar": "موعد"
+      },
+      {
+        "es": "farmacia",
+        "ar": "صيدلية"
+      },
+      {
+        "es": "dolor",
+        "ar": "ألم"
+      },
+      {
+        "es": "descanso",
+        "ar": "راحة"
+      },
+      {
+        "es": "menú",
+        "ar": "قائمة الطعام"
+      },
+      {
+        "es": "entrada",
+        "ar": "مقبلات"
+      },
+      {
+        "es": "postre",
+        "ar": "حلوى ختامية"
+      },
+      {
+        "es": "propina",
+        "ar": "إكرامية"
+      },
+      {
+        "es": "cuenta",
+        "ar": "فاتورة المطعم"
+      },
+      {
+        "es": "servilleta",
+        "ar": "منديل مائدة"
+      },
+      {
+        "es": "cuchara",
+        "ar": "ملعقة"
+      },
+      {
+        "es": "tenedor",
+        "ar": "شوكة"
+      },
+      {
+        "es": "cuchillo",
+        "ar": "سكين"
+      },
+      {
+        "es": "ingrediente",
+        "ar": "مكون"
+      },
+      {
+        "es": "alquiler",
+        "ar": "إيجار"
+      },
+      {
+        "es": "vecino",
+        "ar": "جار"
+      },
+      {
+        "es": "ascensor",
+        "ar": "مصعد"
+      },
+      {
+        "es": "escalera",
+        "ar": "درج"
+      },
+      {
+        "es": "balcón",
+        "ar": "شرفة"
+      },
+      {
+        "es": "mudanza",
+        "ar": "انتقال للسكن"
+      },
+      {
+        "es": "enchufe",
+        "ar": "مقبس كهربائي"
+      },
+      {
+        "es": "lavadora",
+        "ar": "غسالة"
+      },
+      {
+        "es": "nevera",
+        "ar": "ثلاجة"
+      },
+      {
+        "es": "ducha",
+        "ar": "دش"
+      },
+      {
+        "es": "oferta",
+        "ar": "عرض تخفيض"
+      },
+      {
+        "es": "descuento",
+        "ar": "خصم"
+      },
+      {
+        "es": "recibo",
+        "ar": "إيصال"
+      },
+      {
+        "es": "talla",
+        "ar": "مقاس"
+      },
+      {
+        "es": "efectivo",
+        "ar": "نقد"
+      },
+      {
+        "es": "tarjeta",
+        "ar": "بطاقة"
+      },
+      {
+        "es": "devolución",
+        "ar": "إرجاع السلعة"
+      },
+      {
+        "es": "probador",
+        "ar": "غرفة قياس"
+      },
+      {
+        "es": "caja",
+        "ar": "صندوق الدفع"
+      },
+      {
+        "es": "precio",
+        "ar": "سعر"
+      },
+      {
+        "es": "nublado",
+        "ar": "غائم"
+      },
+      {
+        "es": "tormenta",
+        "ar": "عاصفة"
+      },
+      {
+        "es": "viento",
+        "ar": "رياح"
+      },
+      {
+        "es": "niebla",
+        "ar": "ضباب"
+      },
+      {
+        "es": "nieve",
+        "ar": "ثلج"
+      },
+      {
+        "es": "lluvia",
+        "ar": "مطر"
+      },
+      {
+        "es": "pronóstico",
+        "ar": "توقع الطقس"
+      },
+      {
+        "es": "temperatura",
+        "ar": "درجة الحرارة"
+      },
+      {
+        "es": "sombrilla",
+        "ar": "مظلة شمس"
+      },
+      {
+        "es": "paraguas",
+        "ar": "مظلة مطر"
+      },
+      {
+        "es": "excursión",
+        "ar": "نزهة"
+      },
+      {
+        "es": "sendero",
+        "ar": "درب"
+      },
+      {
+        "es": "playa",
+        "ar": "شاطئ"
+      },
+      {
+        "es": "montaña",
+        "ar": "جبل"
+      },
+      {
+        "es": "bosque",
+        "ar": "غابة"
+      },
+      {
+        "es": "lago",
+        "ar": "بحيرة"
+      },
+      {
+        "es": "museo",
+        "ar": "متحف"
+      },
+      {
+        "es": "entrada libre",
+        "ar": "دخول مجاني"
+      },
+      {
+        "es": "guía",
+        "ar": "مرشد"
+      },
+      {
+        "es": "mapa",
+        "ar": "خريطة"
+      },
+      {
+        "es": "ahorrar",
+        "ar": "يدخر"
+      },
+      {
+        "es": "gastar",
+        "ar": "ينفق"
+      },
+      {
+        "es": "prestar",
+        "ar": "يعير"
+      },
+      {
+        "es": "pedir prestado",
+        "ar": "يستعير"
+      },
+      {
+        "es": "enviar",
+        "ar": "يرسل"
+      },
+      {
+        "es": "recibir",
+        "ar": "يتلقى"
+      },
+      {
+        "es": "rellenar",
+        "ar": "يملأ استمارة"
+      },
+      {
+        "es": "firmar",
+        "ar": "يوقع"
+      },
+      {
+        "es": "guardar",
+        "ar": "يحفظ"
+      },
+      {
+        "es": "perder",
+        "ar": "يفقد"
+      },
+      {
+        "es": "reunión",
+        "ar": "اجتماع"
+      },
+      {
+        "es": "horario",
+        "ar": "جدول مواعيد"
+      },
+      {
+        "es": "sueldo",
+        "ar": "راتب"
+      },
+      {
+        "es": "turno",
+        "ar": "وردية"
+      },
+      {
+        "es": "tarea",
+        "ar": "مهمة"
+      },
+      {
+        "es": "compañero",
+        "ar": "زميل"
+      },
+      {
+        "es": "oficina",
+        "ar": "مكتب"
+      },
+      {
+        "es": "jefe",
+        "ar": "رئيس العمل"
+      },
+      {
+        "es": "vacaciones",
+        "ar": "إجازة"
+      },
+      {
+        "es": "uniforme",
+        "ar": "زي موحد"
+      },
+      {
+        "es": "aburrido",
+        "ar": "شاعر بالملل"
+      },
+      {
+        "es": "contento",
+        "ar": "مسرور"
+      },
+      {
+        "es": "preocupado",
+        "ar": "قلق"
+      },
+      {
+        "es": "enfermo",
+        "ar": "مريض"
+      },
+      {
+        "es": "cansado",
+        "ar": "متعب"
+      },
+      {
+        "es": "ocupado",
+        "ar": "مشغول"
+      },
+      {
+        "es": "enfadado",
+        "ar": "غاضب"
+      },
+      {
+        "es": "tranquilo",
+        "ar": "هادئ"
+      },
+      {
+        "es": "orgulloso",
+        "ar": "فخور"
+      },
+      {
+        "es": "asustado",
+        "ar": "خائف"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "السفر",
+        "prompt": "Has perdido el billete. Habla con el personal de la estación."
+      },
+      {
+        "topic": "السفر",
+        "prompt": "Tu vuelo sale con retraso. Pregunta por la nueva hora."
+      },
+      {
+        "topic": "السفر",
+        "prompt": "Tu maleta no aparece. Describe su aspecto."
+      },
+      {
+        "topic": "السفر",
+        "prompt": "Quieres cambiar de asiento. Pide el cambio con cortesía."
+      },
+      {
+        "topic": "السفر",
+        "prompt": "Reserva una habitación doble para tres noches."
+      },
+      {
+        "topic": "السفر",
+        "prompt": "La ducha del hotel no funciona. Avisa a recepción."
+      },
+      {
+        "topic": "السفر",
+        "prompt": "Pregunta qué documentos necesitas para alquilar un coche."
+      },
+      {
+        "topic": "السفر",
+        "prompt": "Explica por qué llegaste tarde al aeropuerto."
+      },
+      {
+        "topic": "السفر",
+        "prompt": "Pide información sobre una excursión de medio día."
+      },
+      {
+        "topic": "السفر",
+        "prompt": "Organiza el viaje del próximo puente con un amigo."
+      },
+      {
+        "topic": "الصحة",
+        "prompt": "Desde ayer tienes tos. Describe los síntomas al médico."
+      },
+      {
+        "topic": "الصحة",
+        "prompt": "Necesitas cambiar una cita médica. Llama a la consulta."
+      },
+      {
+        "topic": "الصحة",
+        "prompt": "Pregunta al farmacéutico cómo se usa un producto según el prospecto."
+      },
+      {
+        "topic": "الصحة",
+        "prompt": "Tu amigo se siente mareado. Pregunta cómo se encuentra."
+      },
+      {
+        "topic": "الصحة",
+        "prompt": "Explica cuándo empezaste a sentir dolor de espalda."
+      },
+      {
+        "topic": "الصحة",
+        "prompt": "No puedes ir a trabajar porque estás enfermo. Avisa a tu jefe."
+      },
+      {
+        "topic": "الصحة",
+        "prompt": "Pide una cita con el dentista para la semana próxima."
+      },
+      {
+        "topic": "الصحة",
+        "prompt": "Describe un pequeño accidente doméstico que tuviste."
+      },
+      {
+        "topic": "الصحة",
+        "prompt": "Cuenta qué haces para mantenerte en forma."
+      },
+      {
+        "topic": "الصحة",
+        "prompt": "Pregunta dónde está el centro de salud más cercano."
+      },
+      {
+        "topic": "المطعم",
+        "prompt": "Pide una mesa para cuatro sin reserva."
+      },
+      {
+        "topic": "المطعم",
+        "prompt": "No puedes comer frutos secos. Pregunta por los ingredientes."
+      },
+      {
+        "topic": "المطعم",
+        "prompt": "Te han servido otro plato. Explica el error."
+      },
+      {
+        "topic": "المطعم",
+        "prompt": "Recomienda un postre que has probado."
+      },
+      {
+        "topic": "المطعم",
+        "prompt": "Pregunta si el menú incluye bebida."
+      },
+      {
+        "topic": "المطعم",
+        "prompt": "Pide que te preparen la comida para llevar."
+      },
+      {
+        "topic": "المطعم",
+        "prompt": "Compara dos platos antes de elegir."
+      },
+      {
+        "topic": "المطعم",
+        "prompt": "Invita a un amigo a cenar y acuerda la hora."
+      },
+      {
+        "topic": "المطعم",
+        "prompt": "Pregunta si podéis pagar por separado."
+      },
+      {
+        "topic": "المطعم",
+        "prompt": "Expresa que la comida te ha gustado mucho."
+      },
+      {
+        "topic": "السكن",
+        "prompt": "Describe el piso que buscas para alquilar."
+      },
+      {
+        "topic": "السكن",
+        "prompt": "Pregunta al propietario si los gastos están incluidos."
+      },
+      {
+        "topic": "السكن",
+        "prompt": "Tu vecino hace ruido por la noche. Habla con él educadamente."
+      },
+      {
+        "topic": "السكن",
+        "prompt": "La lavadora se ha estropeado. Explica qué pasó."
+      },
+      {
+        "topic": "السكن",
+        "prompt": "Pregunta cuándo puedes visitar una vivienda."
+      },
+      {
+        "topic": "السكن",
+        "prompt": "Cuenta cómo fue tu última mudanza."
+      },
+      {
+        "topic": "السكن",
+        "prompt": "Pide prestada una herramienta a un vecino."
+      },
+      {
+        "topic": "السكن",
+        "prompt": "Describe las ventajas de vivir cerca del trabajo."
+      },
+      {
+        "topic": "السكن",
+        "prompt": "Has olvidado las llaves dentro. Llama al propietario."
+      },
+      {
+        "topic": "السكن",
+        "prompt": "Acuerda con tu compañero de piso cómo repartir la limpieza."
+      },
+      {
+        "topic": "التسوق والخدمات",
+        "prompt": "Devuelve una prenda que compraste ayer."
+      },
+      {
+        "topic": "التسوق والخدمات",
+        "prompt": "Pregunta si una oferta sigue vigente."
+      },
+      {
+        "topic": "التسوق والخدمات",
+        "prompt": "Has recibido una talla equivocada. Pide un cambio."
+      },
+      {
+        "topic": "التسوق والخدمات",
+        "prompt": "Compara dos teléfonos según su precio y tamaño."
+      },
+      {
+        "topic": "التسوق والخدمات",
+        "prompt": "Pide un recibo después de pagar."
+      },
+      {
+        "topic": "التسوق والخدمات",
+        "prompt": "Explica que el cajero no te ha devuelto bien el cambio."
+      },
+      {
+        "topic": "التسوق والخدمات",
+        "prompt": "Pregunta por la fecha de entrega de un pedido."
+      },
+      {
+        "topic": "التسوق والخدمات",
+        "prompt": "Busca un regalo para una persona que conoces bien."
+      },
+      {
+        "topic": "التسوق والخدمات",
+        "prompt": "Pregunta cómo enviar un paquete a otro país."
+      },
+      {
+        "topic": "التسوق والخدمات",
+        "prompt": "Pide que te arreglen los zapatos antes del viernes."
+      },
+      {
+        "topic": "العمل والدراسة",
+        "prompt": "Cuenta qué hiciste en tu primer día de trabajo."
+      },
+      {
+        "topic": "العمل والدراسة",
+        "prompt": "Pregunta a un compañero cómo usar la impresora."
+      },
+      {
+        "topic": "العمل والدراسة",
+        "prompt": "Explica que no puedes asistir a una reunión mañana."
+      },
+      {
+        "topic": "العمل والدراسة",
+        "prompt": "Describe las tareas que haces normalmente en tu empleo."
+      },
+      {
+        "topic": "العمل والدراسة",
+        "prompt": "Pide a tu jefe permiso para salir antes."
+      },
+      {
+        "topic": "العمل والدراسة",
+        "prompt": "Cuenta cómo aprendiste una habilidad nueva."
+      },
+      {
+        "topic": "العمل والدراسة",
+        "prompt": "Pregunta por las condiciones de un curso de español."
+      },
+      {
+        "topic": "العمل والدراسة",
+        "prompt": "Acuerda una hora para estudiar con un compañero."
+      },
+      {
+        "topic": "العمل والدراسة",
+        "prompt": "Explica qué trabajo te gustaría tener en el futuro."
+      },
+      {
+        "topic": "العمل والدراسة",
+        "prompt": "Pide ayuda para rellenar un formulario."
+      },
+      {
+        "topic": "الذكريات",
+        "prompt": "Cuenta qué hiciste durante tus últimas vacaciones."
+      },
+      {
+        "topic": "الذكريات",
+        "prompt": "Describe cómo era tu colegio de niño."
+      },
+      {
+        "topic": "الذكريات",
+        "prompt": "Habla de una comida especial que probaste."
+      },
+      {
+        "topic": "الذكريات",
+        "prompt": "Cuenta cómo conociste a tu mejor amigo."
+      },
+      {
+        "topic": "الذكريات",
+        "prompt": "Describe un regalo que recibiste y por qué te gustó."
+      },
+      {
+        "topic": "الذكريات",
+        "prompt": "Explica qué pasó la última vez que perdiste algo."
+      },
+      {
+        "topic": "الذكريات",
+        "prompt": "Habla de una película que viste la semana pasada."
+      },
+      {
+        "topic": "الذكريات",
+        "prompt": "Cuenta cómo celebraste tu último cumpleaños."
+      },
+      {
+        "topic": "الذكريات",
+        "prompt": "Describe una ciudad que visitaste por primera vez."
+      },
+      {
+        "topic": "الذكريات",
+        "prompt": "Explica una experiencia divertida en el transporte público."
+      },
+      {
+        "topic": "الخطط",
+        "prompt": "¿Qué vas a hacer después de terminar el curso?"
+      },
+      {
+        "topic": "الخطط",
+        "prompt": "Organiza una fiesta sorpresa con un amigo."
+      },
+      {
+        "topic": "الخطط",
+        "prompt": "Propón una actividad para un día de lluvia."
+      },
+      {
+        "topic": "الخطط",
+        "prompt": "Explica qué llevarás a una excursión a la montaña."
+      },
+      {
+        "topic": "الخطط",
+        "prompt": "Acuerda qué película ver con tu familia."
+      },
+      {
+        "topic": "الخطط",
+        "prompt": "Cuenta tus planes para aprender otra habilidad."
+      },
+      {
+        "topic": "الخطط",
+        "prompt": "Invita a un compañero a practicar español el fin de semana."
+      },
+      {
+        "topic": "الخطط",
+        "prompt": "Explica cómo vas a ahorrar para un viaje."
+      },
+      {
+        "topic": "الخطط",
+        "prompt": "El picnic se cancela por el tiempo. Propón otro plan."
+      },
+      {
+        "topic": "الخطط",
+        "prompt": "Pregunta qué actividades habrá en una fiesta local."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Da las gracias por un favor que te han hecho."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Disculpa tu retraso al llegar a una cita."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Felicita a un amigo por su nuevo trabajo."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Rechaza una invitación con amabilidad."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Pide a un vecino que recoja un paquete por ti."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Anima a alguien que tiene un examen mañana."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Presenta a dos amigos que no se conocen."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Explica que te gustaría mantener el contacto después de un curso."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Pregunta a un amigo cómo se encuentra después de un viaje largo."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Agradece una invitación a cenar y ofrece llevar algo."
+      },
+      {
+        "topic": "الترفيه والمدينة",
+        "prompt": "Pregunta por los horarios de un museo."
+      },
+      {
+        "topic": "الترفيه والمدينة",
+        "prompt": "Compra entradas para un concierto."
+      },
+      {
+        "topic": "الترفيه والمدينة",
+        "prompt": "Pide indicaciones para llegar a una piscina municipal."
+      },
+      {
+        "topic": "الترفيه والمدينة",
+        "prompt": "Describe tu ruta favorita para pasear."
+      },
+      {
+        "topic": "الترفيه والمدينة",
+        "prompt": "Pregunta qué actividades son gratuitas en un festival."
+      },
+      {
+        "topic": "الترفيه والمدينة",
+        "prompt": "Compara la playa y la montaña como destino de vacaciones."
+      },
+      {
+        "topic": "الترفيه والمدينة",
+        "prompt": "Explica por qué prefieres un tipo de música."
+      },
+      {
+        "topic": "الترفيه والمدينة",
+        "prompt": "Inscríbete en una actividad deportiva."
+      },
+      {
+        "topic": "الترفيه والمدينة",
+        "prompt": "Pregunta si puedes llevar a tu perro a un parque."
+      },
+      {
+        "topic": "الترفيه والمدينة",
+        "prompt": "Recomienda un lugar de tu ciudad a un visitante."
+      }
+    ]
+  },
+  "B1": {
+    "vocab": [
+      {
+        "es": "solicitud",
+        "ar": "طلب رسمي"
+      },
+      {
+        "es": "entrevista",
+        "ar": "مقابلة"
+      },
+      {
+        "es": "contrato",
+        "ar": "عقد"
+      },
+      {
+        "es": "experiencia",
+        "ar": "خبرة"
+      },
+      {
+        "es": "habilidad",
+        "ar": "مهارة"
+      },
+      {
+        "es": "puesto",
+        "ar": "منصب"
+      },
+      {
+        "es": "currículum",
+        "ar": "سيرة ذاتية"
+      },
+      {
+        "es": "desempleo",
+        "ar": "بطالة"
+      },
+      {
+        "es": "ascenso",
+        "ar": "ترقية"
+      },
+      {
+        "es": "despido",
+        "ar": "فصل من العمل"
+      },
+      {
+        "es": "reclamación",
+        "ar": "شكوى رسمية"
+      },
+      {
+        "es": "garantía",
+        "ar": "ضمان"
+      },
+      {
+        "es": "reembolso",
+        "ar": "استرداد المال"
+      },
+      {
+        "es": "avería",
+        "ar": "عطل"
+      },
+      {
+        "es": "proveedor",
+        "ar": "مورد"
+      },
+      {
+        "es": "plazo",
+        "ar": "مهلة"
+      },
+      {
+        "es": "entrega",
+        "ar": "تسليم"
+      },
+      {
+        "es": "pedido",
+        "ar": "طلب شراء"
+      },
+      {
+        "es": "daño",
+        "ar": "ضرر"
+      },
+      {
+        "es": "solución",
+        "ar": "حل"
+      },
+      {
+        "es": "contaminación",
+        "ar": "تلوث"
+      },
+      {
+        "es": "reciclaje",
+        "ar": "إعادة تدوير"
+      },
+      {
+        "es": "residuo",
+        "ar": "مخلفات"
+      },
+      {
+        "es": "sequía",
+        "ar": "جفاف"
+      },
+      {
+        "es": "inundación",
+        "ar": "فيضان"
+      },
+      {
+        "es": "consumo",
+        "ar": "استهلاك"
+      },
+      {
+        "es": "ahorro energético",
+        "ar": "توفير الطاقة"
+      },
+      {
+        "es": "recurso",
+        "ar": "مورد طبيعي"
+      },
+      {
+        "es": "especie",
+        "ar": "نوع حي"
+      },
+      {
+        "es": "hábitat",
+        "ar": "موطن طبيعي"
+      },
+      {
+        "es": "amistad",
+        "ar": "صداقة"
+      },
+      {
+        "es": "confianza",
+        "ar": "ثقة"
+      },
+      {
+        "es": "apoyo",
+        "ar": "دعم"
+      },
+      {
+        "es": "consejo",
+        "ar": "نصيحة"
+      },
+      {
+        "es": "malentendido",
+        "ar": "سوء فهم"
+      },
+      {
+        "es": "discusión",
+        "ar": "جدال"
+      },
+      {
+        "es": "disculpa",
+        "ar": "اعتذار"
+      },
+      {
+        "es": "acuerdo",
+        "ar": "اتفاق"
+      },
+      {
+        "es": "desacuerdo",
+        "ar": "اختلاف في الرأي"
+      },
+      {
+        "es": "respeto",
+        "ar": "احترام"
+      },
+      {
+        "es": "costumbre",
+        "ar": "عادة"
+      },
+      {
+        "es": "tradición",
+        "ar": "تقليد"
+      },
+      {
+        "es": "celebración",
+        "ar": "احتفال"
+      },
+      {
+        "es": "fiesta patronal",
+        "ar": "عيد شفيع البلدة"
+      },
+      {
+        "es": "artesanía",
+        "ar": "حرف يدوية"
+      },
+      {
+        "es": "patrimonio",
+        "ar": "تراث"
+      },
+      {
+        "es": "espectáculo",
+        "ar": "عرض فني"
+      },
+      {
+        "es": "exposición",
+        "ar": "معرض"
+      },
+      {
+        "es": "estreno",
+        "ar": "عرض أول"
+      },
+      {
+        "es": "obra",
+        "ar": "عمل فني"
+      },
+      {
+        "es": "noticia",
+        "ar": "خبر"
+      },
+      {
+        "es": "titular",
+        "ar": "عنوان صحفي"
+      },
+      {
+        "es": "reportaje",
+        "ar": "تقرير صحفي"
+      },
+      {
+        "es": "fuente",
+        "ar": "مصدر"
+      },
+      {
+        "es": "rumor",
+        "ar": "شائعة"
+      },
+      {
+        "es": "encuesta",
+        "ar": "استطلاع"
+      },
+      {
+        "es": "anuncio",
+        "ar": "إعلان"
+      },
+      {
+        "es": "publicidad",
+        "ar": "دعاية تجارية"
+      },
+      {
+        "es": "audiencia",
+        "ar": "جمهور"
+      },
+      {
+        "es": "emisión",
+        "ar": "بث"
+      },
+      {
+        "es": "contraseña",
+        "ar": "كلمة مرور"
+      },
+      {
+        "es": "archivo",
+        "ar": "ملف"
+      },
+      {
+        "es": "descarga",
+        "ar": "تنزيل"
+      },
+      {
+        "es": "red social",
+        "ar": "شبكة اجتماعية"
+      },
+      {
+        "es": "pantalla",
+        "ar": "شاشة"
+      },
+      {
+        "es": "aplicación",
+        "ar": "تطبيق"
+      },
+      {
+        "es": "conexión",
+        "ar": "اتصال"
+      },
+      {
+        "es": "dispositivo",
+        "ar": "جهاز"
+      },
+      {
+        "es": "actualización",
+        "ar": "تحديث"
+      },
+      {
+        "es": "privacidad",
+        "ar": "خصوصية"
+      },
+      {
+        "es": "tratamiento",
+        "ar": "علاج"
+      },
+      {
+        "es": "síntoma",
+        "ar": "عرض مرضي"
+      },
+      {
+        "es": "diagnóstico",
+        "ar": "تشخيص"
+      },
+      {
+        "es": "alergia",
+        "ar": "حساسية"
+      },
+      {
+        "es": "prevención",
+        "ar": "وقاية"
+      },
+      {
+        "es": "recuperación",
+        "ar": "تعافٍ"
+      },
+      {
+        "es": "nutrición",
+        "ar": "تغذية"
+      },
+      {
+        "es": "ejercicio",
+        "ar": "تمرين"
+      },
+      {
+        "es": "ansiedad",
+        "ar": "قلق نفسي"
+      },
+      {
+        "es": "bienestar",
+        "ar": "عافية"
+      },
+      {
+        "es": "matrícula",
+        "ar": "تسجيل دراسي"
+      },
+      {
+        "es": "beca",
+        "ar": "منحة دراسية"
+      },
+      {
+        "es": "asignatura",
+        "ar": "مادة دراسية"
+      },
+      {
+        "es": "apuntes",
+        "ar": "ملاحظات دراسية"
+      },
+      {
+        "es": "calificación",
+        "ar": "درجة تقييم"
+      },
+      {
+        "es": "examen",
+        "ar": "امتحان"
+      },
+      {
+        "es": "título",
+        "ar": "شهادة دراسية"
+      },
+      {
+        "es": "aprendizaje",
+        "ar": "تعلم"
+      },
+      {
+        "es": "prácticas",
+        "ar": "تدريب عملي"
+      },
+      {
+        "es": "esfuerzo",
+        "ar": "جهد"
+      },
+      {
+        "es": "acostumbrarse",
+        "ar": "يعتاد"
+      },
+      {
+        "es": "arrepentirse",
+        "ar": "يندم"
+      },
+      {
+        "es": "atreverse",
+        "ar": "يتجرأ"
+      },
+      {
+        "es": "aprovechar",
+        "ar": "يستفيد من"
+      },
+      {
+        "es": "superar",
+        "ar": "يتجاوز"
+      },
+      {
+        "es": "evitar",
+        "ar": "يتجنب"
+      },
+      {
+        "es": "mejorar",
+        "ar": "يحسن"
+      },
+      {
+        "es": "averiguar",
+        "ar": "يتقصى"
+      },
+      {
+        "es": "solicitar",
+        "ar": "يطلب رسمياً"
+      },
+      {
+        "es": "rechazar",
+        "ar": "يرفض"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "الخبرات",
+        "prompt": "Cuenta un reto que superaste y qué aprendiste."
+      },
+      {
+        "topic": "الخبرات",
+        "prompt": "Explica cómo cambió tu vida al mudarte."
+      },
+      {
+        "topic": "الخبرات",
+        "prompt": "Describe una decisión de la que te arrepientes."
+      },
+      {
+        "topic": "الخبرات",
+        "prompt": "Habla de un objetivo que aún no has alcanzado."
+      },
+      {
+        "topic": "الخبرات",
+        "prompt": "Narra un viaje que no salió según lo previsto."
+      },
+      {
+        "topic": "الخبرات",
+        "prompt": "Cuenta cómo reaccionaste ante una buena noticia inesperada."
+      },
+      {
+        "topic": "الخبرات",
+        "prompt": "Explica qué hábito has cambiado recientemente."
+      },
+      {
+        "topic": "الخبرات",
+        "prompt": "Describe una situación en la que tuviste que improvisar."
+      },
+      {
+        "topic": "الخبرات",
+        "prompt": "Habla de una persona que influyó en tus decisiones."
+      },
+      {
+        "topic": "الخبرات",
+        "prompt": "Relata un recuerdo de infancia y explica por qué lo conservas."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Defiende tu candidatura ante una empresa que busca experiencia."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Explica cómo organizas varias tareas urgentes."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Pide una evaluación de tu desempeño a tu responsable."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Describe un conflicto de equipo y cómo se resolvió."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Negocia un cambio de turno por motivos personales."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Explica qué formación necesitas para progresar profesionalmente."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Compara dos ofertas de empleo con condiciones diferentes."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Propón una mejora en el funcionamiento de tu oficina."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Explica por qué quieres cambiar de profesión."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Cuenta cómo prepararías a un compañero nuevo."
+      },
+      {
+        "topic": "المشكلات والخدمات",
+        "prompt": "Reclama un pedido que llegó dañado."
+      },
+      {
+        "topic": "المشكلات والخدمات",
+        "prompt": "Explica por qué no aceptas un vale en lugar de un reembolso."
+      },
+      {
+        "topic": "المشكلات والخدمات",
+        "prompt": "La factura incluye un servicio que no solicitaste. Reclama."
+      },
+      {
+        "topic": "المشكلات والخدمات",
+        "prompt": "Solicita una explicación por el retraso de una reparación."
+      },
+      {
+        "topic": "المشكلات والخدمات",
+        "prompt": "Has reservado una actividad que se canceló. Negocia otra fecha."
+      },
+      {
+        "topic": "المشكلات والخدمات",
+        "prompt": "Describe un problema de conexión al servicio técnico."
+      },
+      {
+        "topic": "المشكلات والخدمات",
+        "prompt": "Pide al administrador que resuelva una avería comunitaria."
+      },
+      {
+        "topic": "المشكلات والخدمات",
+        "prompt": "Explica por qué una garantía debería cubrir tu caso."
+      },
+      {
+        "topic": "المشكلات والخدمات",
+        "prompt": "Comenta una mala experiencia sin insultar a nadie."
+      },
+      {
+        "topic": "المشكلات والخدمات",
+        "prompt": "Propón una solución cuando dos clientes tienen la misma reserva."
+      },
+      {
+        "topic": "النصائح",
+        "prompt": "Aconseja a un amigo que no sabe organizar su tiempo."
+      },
+      {
+        "topic": "النصائح",
+        "prompt": "Sugiere métodos a alguien que teme hablar en público."
+      },
+      {
+        "topic": "النصائح",
+        "prompt": "Explica qué harías si perdieras un documento importante."
+      },
+      {
+        "topic": "النصائح",
+        "prompt": "Recomienda hábitos de estudio a un alumno desmotivado."
+      },
+      {
+        "topic": "النصائح",
+        "prompt": "Ayuda a un amigo a elegir entre dos cursos."
+      },
+      {
+        "topic": "النصائح",
+        "prompt": "Propón maneras de reducir el estrés antes de una entrevista."
+      },
+      {
+        "topic": "النصائح",
+        "prompt": "Aconseja a alguien que tiene dificultades para hacer amigos."
+      },
+      {
+        "topic": "النصائح",
+        "prompt": "Sugiere cómo practicar idiomas sin gastar mucho dinero."
+      },
+      {
+        "topic": "النصائح",
+        "prompt": "Habla con alguien que quiere empezar a vivir solo."
+      },
+      {
+        "topic": "النصائح",
+        "prompt": "Ayuda a un compañero a preparar una conversación difícil."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Explica cómo separas los residuos en casa."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Propón una campaña para ahorrar agua en tu barrio."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Compara los beneficios de ir en bicicleta y en coche."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Describe las consecuencias de una sequía para una comunidad."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Sugiere medidas para reducir los envases de un solo uso."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Explica por qué te preocupa la contaminación del aire."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Debate si es conveniente comprar productos locales."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Cuenta una acción ambiental en la que participarías."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Propón un plan para limpiar un espacio público."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Explica cómo reducirías el desperdicio de alimentos."
+      },
+      {
+        "topic": "الإعلام والتكنولوجيا",
+        "prompt": "Explica cómo compruebas una noticia antes de compartirla."
+      },
+      {
+        "topic": "الإعلام والتكنولوجيا",
+        "prompt": "Cuenta una experiencia con una aplicación útil."
+      },
+      {
+        "topic": "الإعلام والتكنولوجيا",
+        "prompt": "Describe ventajas e inconvenientes de usar redes sociales."
+      },
+      {
+        "topic": "الإعلام والتكنولوجيا",
+        "prompt": "Ayuda a alguien que ha olvidado su contraseña."
+      },
+      {
+        "topic": "الإعلام والتكنولوجيا",
+        "prompt": "Opina sobre el uso del móvil durante las comidas."
+      },
+      {
+        "topic": "الإعلام والتكنولوجيا",
+        "prompt": "Explica qué datos no compartirías en internet."
+      },
+      {
+        "topic": "الإعلام والتكنولوجيا",
+        "prompt": "Compara la prensa digital con la impresa."
+      },
+      {
+        "topic": "الإعلام والتكنولوجيا",
+        "prompt": "Recomienda un pódcast y justifica tu elección."
+      },
+      {
+        "topic": "الإعلام والتكنولوجيا",
+        "prompt": "Explica cómo limitarías tus notificaciones."
+      },
+      {
+        "topic": "الإعلام والتكنولوجيا",
+        "prompt": "Describe una noticia reciente ficticia y distingue los hechos de tu opinión."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Aclara un malentendido con un compañero sin culparlo."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Explica qué cualidades valoras en una amistad."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Propón un acuerdo entre dos amigos que discuten."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Disculpa un error que perjudicó a otra persona."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Habla de cómo mantienes amistades a distancia."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Expresa desacuerdo con un familiar de forma respetuosa."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Pide apoyo a alguien sin exigirlo."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Reacciona ante una crítica constructiva."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Explica por qué es importante cumplir una promesa."
+      },
+      {
+        "topic": "العلاقات",
+        "prompt": "Cuenta cómo resolverías una diferencia cultural con un amigo."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Describe una tradición de tu país a un visitante extranjero."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Compara dos maneras de celebrar una boda."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Explica qué has aprendido de una obra de arte."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Recomienda un libro sin revelar el final."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Habla sobre un plato típico y su historia familiar."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Explica por qué preservarías un edificio histórico."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Cuenta qué te sorprendió de una costumbre extranjera."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Propón actividades para un intercambio cultural."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Describe una película que te hizo cambiar de opinión."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Explica cómo celebrarías una fiesta con personas de varias culturas."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Explica cómo mejorarías una clase de idiomas."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Describe tus dificultades con una asignatura y pide ayuda."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Compara aprender de forma presencial y a distancia."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Propón un proyecto de grupo sobre tu ciudad."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Explica cómo prepararías un examen oral."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Cuenta qué aprendiste en unas prácticas profesionales."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Justifica por qué elegirías un curso intensivo."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Habla de una habilidad que no se enseña en la escuela."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Pide información sobre una beca y sus requisitos."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Explica cómo evaluarías tu propio progreso en español."
+      },
+      {
+        "topic": "المجتمع والصحة",
+        "prompt": "Propón una actividad para combatir la soledad en el barrio."
+      },
+      {
+        "topic": "المجتمع والصحة",
+        "prompt": "Habla de las ventajas de participar en voluntariado."
+      },
+      {
+        "topic": "المجتمع والصحة",
+        "prompt": "Explica cómo organizas una rutina saludable con poco tiempo."
+      },
+      {
+        "topic": "المجتمع والصحة",
+        "prompt": "Describe una dificultad de acceso al transporte público."
+      },
+      {
+        "topic": "المجتمع والصحة",
+        "prompt": "Opina sobre el horario comercial en tu ciudad."
+      },
+      {
+        "topic": "المجتمع والصحة",
+        "prompt": "Sugiere formas de hacer más accesible una biblioteca."
+      },
+      {
+        "topic": "المجتمع والصحة",
+        "prompt": "Explica cómo apoyarías a alguien que acaba de llegar al país."
+      },
+      {
+        "topic": "المجتمع والصحة",
+        "prompt": "Compara vivir en un pueblo y en una gran ciudad."
+      },
+      {
+        "topic": "المجتمع والصحة",
+        "prompt": "Propón un evento deportivo para recaudar fondos."
+      },
+      {
+        "topic": "المجتمع والصحة",
+        "prompt": "Habla de cómo equilibrar el descanso y las responsabilidades."
+      }
+    ]
+  },
+  "B2": {
+    "vocab": [
+      {
+        "es": "desigualdad",
+        "ar": "تفاوت اجتماعي"
+      },
+      {
+        "es": "vulnerabilidad",
+        "ar": "هشاشة"
+      },
+      {
+        "es": "integración",
+        "ar": "اندماج"
+      },
+      {
+        "es": "discriminación",
+        "ar": "تمييز"
+      },
+      {
+        "es": "convivencia",
+        "ar": "تعايش"
+      },
+      {
+        "es": "ciudadanía",
+        "ar": "مواطنة"
+      },
+      {
+        "es": "exclusión",
+        "ar": "إقصاء"
+      },
+      {
+        "es": "equidad",
+        "ar": "إنصاف"
+      },
+      {
+        "es": "solidaridad",
+        "ar": "تضامن"
+      },
+      {
+        "es": "movilidad social",
+        "ar": "حراك اجتماعي"
+      },
+      {
+        "es": "inflación",
+        "ar": "تضخم"
+      },
+      {
+        "es": "déficit",
+        "ar": "عجز مالي"
+      },
+      {
+        "es": "presupuesto",
+        "ar": "ميزانية"
+      },
+      {
+        "es": "inversión",
+        "ar": "استثمار"
+      },
+      {
+        "es": "rentabilidad",
+        "ar": "ربحية"
+      },
+      {
+        "es": "endeudamiento",
+        "ar": "مديونية"
+      },
+      {
+        "es": "subvención",
+        "ar": "دعم مالي"
+      },
+      {
+        "es": "impuesto",
+        "ar": "ضريبة"
+      },
+      {
+        "es": "poder adquisitivo",
+        "ar": "قدرة شرائية"
+      },
+      {
+        "es": "recesión",
+        "ar": "ركود"
+      },
+      {
+        "es": "sostenibilidad",
+        "ar": "استدامة"
+      },
+      {
+        "es": "biodiversidad",
+        "ar": "تنوع حيوي"
+      },
+      {
+        "es": "emisiones",
+        "ar": "انبعاثات"
+      },
+      {
+        "es": "deforestación",
+        "ar": "إزالة الغابات"
+      },
+      {
+        "es": "energía renovable",
+        "ar": "طاقة متجددة"
+      },
+      {
+        "es": "huella de carbono",
+        "ar": "بصمة كربونية"
+      },
+      {
+        "es": "conservación",
+        "ar": "صون الطبيعة"
+      },
+      {
+        "es": "escasez",
+        "ar": "ندرة"
+      },
+      {
+        "es": "desertificación",
+        "ar": "تصحر"
+      },
+      {
+        "es": "ecosistema",
+        "ar": "نظام بيئي"
+      },
+      {
+        "es": "argumento",
+        "ar": "حجة"
+      },
+      {
+        "es": "contraargumento",
+        "ar": "حجة مضادة"
+      },
+      {
+        "es": "premisa",
+        "ar": "مقدمة استدلالية"
+      },
+      {
+        "es": "evidencia",
+        "ar": "دليل"
+      },
+      {
+        "es": "postura",
+        "ar": "موقف فكري"
+      },
+      {
+        "es": "consenso",
+        "ar": "توافق"
+      },
+      {
+        "es": "objeción",
+        "ar": "اعتراض"
+      },
+      {
+        "es": "matiz",
+        "ar": "فارق دقيق"
+      },
+      {
+        "es": "sesgo",
+        "ar": "تحيز"
+      },
+      {
+        "es": "falacia",
+        "ar": "مغالطة"
+      },
+      {
+        "es": "innovación",
+        "ar": "ابتكار"
+      },
+      {
+        "es": "automatización",
+        "ar": "أتمتة"
+      },
+      {
+        "es": "algoritmo",
+        "ar": "خوارزمية"
+      },
+      {
+        "es": "ciberseguridad",
+        "ar": "أمن سيبراني"
+      },
+      {
+        "es": "brecha digital",
+        "ar": "فجوة رقمية"
+      },
+      {
+        "es": "vigilancia",
+        "ar": "مراقبة"
+      },
+      {
+        "es": "inteligencia artificial",
+        "ar": "ذكاء اصطناعي"
+      },
+      {
+        "es": "obsolescencia",
+        "ar": "تقادم"
+      },
+      {
+        "es": "accesibilidad",
+        "ar": "إتاحة"
+      },
+      {
+        "es": "teletrabajo",
+        "ar": "عمل عن بعد"
+      },
+      {
+        "es": "negociación",
+        "ar": "تفاوض"
+      },
+      {
+        "es": "concesión",
+        "ar": "تنازل"
+      },
+      {
+        "es": "cláusula",
+        "ar": "بند تعاقدي"
+      },
+      {
+        "es": "incumplimiento",
+        "ar": "إخلال"
+      },
+      {
+        "es": "mediación",
+        "ar": "وساطة"
+      },
+      {
+        "es": "litigio",
+        "ar": "نزاع قضائي"
+      },
+      {
+        "es": "contrapartida",
+        "ar": "مقابل"
+      },
+      {
+        "es": "compromiso",
+        "ar": "التزام"
+      },
+      {
+        "es": "controversia",
+        "ar": "جدل عام"
+      },
+      {
+        "es": "viabilidad",
+        "ar": "جدوى"
+      },
+      {
+        "es": "rendimiento",
+        "ar": "أداء"
+      },
+      {
+        "es": "productividad",
+        "ar": "إنتاجية"
+      },
+      {
+        "es": "competencia",
+        "ar": "منافسة"
+      },
+      {
+        "es": "liderazgo",
+        "ar": "قيادة"
+      },
+      {
+        "es": "delegación",
+        "ar": "تفويض"
+      },
+      {
+        "es": "plantilla",
+        "ar": "طاقم الموظفين"
+      },
+      {
+        "es": "conciliación laboral",
+        "ar": "توازن العمل والحياة"
+      },
+      {
+        "es": "rotación",
+        "ar": "تناوب الموظفين"
+      },
+      {
+        "es": "trayectoria",
+        "ar": "مسار مهني"
+      },
+      {
+        "es": "reconversión",
+        "ar": "إعادة تأهيل مهني"
+      },
+      {
+        "es": "veracidad",
+        "ar": "صدق المعلومات"
+      },
+      {
+        "es": "manipulación",
+        "ar": "تلاعب"
+      },
+      {
+        "es": "difusión",
+        "ar": "نشر"
+      },
+      {
+        "es": "desinformación",
+        "ar": "تضليل"
+      },
+      {
+        "es": "polarización",
+        "ar": "استقطاب"
+      },
+      {
+        "es": "censura",
+        "ar": "رقابة"
+      },
+      {
+        "es": "pluralismo",
+        "ar": "تعددية"
+      },
+      {
+        "es": "credibilidad",
+        "ar": "مصداقية"
+      },
+      {
+        "es": "filtración",
+        "ar": "تسريب"
+      },
+      {
+        "es": "rectificación",
+        "ar": "تصحيح منشور"
+      },
+      {
+        "es": "autonomía",
+        "ar": "استقلالية"
+      },
+      {
+        "es": "resiliencia",
+        "ar": "قدرة على الصمود"
+      },
+      {
+        "es": "empatía",
+        "ar": "تعاطف"
+      },
+      {
+        "es": "autoestima",
+        "ar": "تقدير الذات"
+      },
+      {
+        "es": "agotamiento",
+        "ar": "إنهاك"
+      },
+      {
+        "es": "frustración",
+        "ar": "إحباط"
+      },
+      {
+        "es": "motivación",
+        "ar": "دافعية"
+      },
+      {
+        "es": "incertidumbre",
+        "ar": "عدم يقين"
+      },
+      {
+        "es": "expectativa",
+        "ar": "توقع"
+      },
+      {
+        "es": "perseverancia",
+        "ar": "مثابرة"
+      },
+      {
+        "es": "fomentar",
+        "ar": "يشجع"
+      },
+      {
+        "es": "impulsar",
+        "ar": "يدفع قدماً"
+      },
+      {
+        "es": "mitigar",
+        "ar": "يخفف"
+      },
+      {
+        "es": "cuestionar",
+        "ar": "يشكك في"
+      },
+      {
+        "es": "plantear",
+        "ar": "يطرح"
+      },
+      {
+        "es": "rebatir",
+        "ar": "يدحض"
+      },
+      {
+        "es": "justificar",
+        "ar": "يبرر"
+      },
+      {
+        "es": "prever",
+        "ar": "يتوقع مسبقاً"
+      },
+      {
+        "es": "renunciar",
+        "ar": "يتخلى عن"
+      },
+      {
+        "es": "reivindicar",
+        "ar": "يطالب بحق"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "المجتمع",
+        "prompt": "Debate si la vivienda debería ser una prioridad de la inversión pública."
+      },
+      {
+        "topic": "المجتمع",
+        "prompt": "Defiende medidas para reducir la brecha salarial sin ignorar costes."
+      },
+      {
+        "topic": "المجتمع",
+        "prompt": "Examina si el turismo masivo beneficia a los residentes."
+      },
+      {
+        "topic": "المجتمع",
+        "prompt": "Argumenta a favor o en contra de la jornada laboral de cuatro días."
+      },
+      {
+        "topic": "المجتمع",
+        "prompt": "Propón una política de integración para recién llegados."
+      },
+      {
+        "topic": "المجتمع",
+        "prompt": "Discute los límites de la libertad individual en espacios compartidos."
+      },
+      {
+        "topic": "المجتمع",
+        "prompt": "Evalúa la conveniencia de incentivar la natalidad mediante ayudas."
+      },
+      {
+        "topic": "المجتمع",
+        "prompt": "Compara la igualdad de oportunidades con la igualdad de resultados."
+      },
+      {
+        "topic": "المجتمع",
+        "prompt": "Debate si el voluntariado debería sustituir servicios públicos."
+      },
+      {
+        "topic": "المجتمع",
+        "prompt": "Plantea soluciones al aislamiento social de las personas mayores."
+      },
+      {
+        "topic": "الاقتصاد",
+        "prompt": "Explica cómo la inflación afecta a hogares con ingresos distintos."
+      },
+      {
+        "topic": "الاقتصاد",
+        "prompt": "Defiende un presupuesto limitado frente a varias demandas urgentes."
+      },
+      {
+        "topic": "الاقتصاد",
+        "prompt": "Analiza los pros y contras de subvencionar el transporte."
+      },
+      {
+        "topic": "الاقتصاد",
+        "prompt": "Negocia un aumento de sueldo basándote en resultados."
+      },
+      {
+        "topic": "الاقتصاد",
+        "prompt": "Debate si las compras a plazos favorecen el endeudamiento."
+      },
+      {
+        "topic": "الاقتصاد",
+        "prompt": "Compara el riesgo de emprender con la estabilidad de un empleo."
+      },
+      {
+        "topic": "الاقتصاد",
+        "prompt": "Propón medidas para atraer inversión sin perjudicar el entorno."
+      },
+      {
+        "topic": "الاقتصاد",
+        "prompt": "Examina cómo afecta una subida de tipos a un préstamo."
+      },
+      {
+        "topic": "الاقتصاد",
+        "prompt": "Argumenta si un impuesto ambiental debería compensarse a ciertos hogares."
+      },
+      {
+        "topic": "الاقتصاد",
+        "prompt": "Evalúa la utilidad de fomentar el comercio de proximidad."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Defiende una transición energética que considere a los trabajadores afectados."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Discute la viabilidad de prohibir vehículos contaminantes en el centro."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Negocia con vecinos el emplazamiento de una instalación renovable."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Compara los costes de prevenir incendios con los de repararlos."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Analiza si reciclar basta para resolver el problema de los residuos."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Propón una política para reducir el consumo excesivo de agua."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Debate sobre los límites del crecimiento turístico en espacios protegidos."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Examina responsabilidades individuales y empresariales frente a las emisiones."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Justifica una inversión en restauración de hábitats."
+      },
+      {
+        "topic": "البيئة",
+        "prompt": "Evalúa cómo repartir los costes de una adaptación climática."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "prompt": "Debate el uso de inteligencia artificial en la selección de personal."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "prompt": "Argumenta si los menores deberían tener acceso libre a redes sociales."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "prompt": "Propón límites a la vigilancia mediante cámaras en el trabajo."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "prompt": "Compara automatizar tareas y formar a los empleados."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "prompt": "Examina el impacto de las plataformas digitales en los comercios."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "prompt": "Defiende medidas contra la brecha digital en zonas rurales."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "prompt": "Negocia una política de teletrabajo para un equipo internacional."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "prompt": "Evalúa las ventajas y riesgos de los pagos exclusivamente digitales."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "prompt": "Discute quién debería responsabilizarse de una filtración de datos."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "prompt": "Explica cómo evitarías que una aplicación excluyera a personas con discapacidad."
+      },
+      {
+        "topic": "التفاوض",
+        "prompt": "Negocia el plazo de entrega de un proyecto que acumula retraso."
+      },
+      {
+        "topic": "التفاوض",
+        "prompt": "Rechaza una cláusula contractual y ofrece una alternativa."
+      },
+      {
+        "topic": "التفاوض",
+        "prompt": "Media entre dos departamentos que compiten por recursos."
+      },
+      {
+        "topic": "التفاوض",
+        "prompt": "Solicita una compensación por el incumplimiento de un acuerdo."
+      },
+      {
+        "topic": "التفاوض",
+        "prompt": "Defiende una propuesta ante una objeción presupuestaria concreta."
+      },
+      {
+        "topic": "التفاوض",
+        "prompt": "Negocia con un proveedor una reducción de precio sin bajar calidad."
+      },
+      {
+        "topic": "التفاوض",
+        "prompt": "Acuerda las responsabilidades de dos socios antes de lanzar un negocio."
+      },
+      {
+        "topic": "التفاوض",
+        "prompt": "Propón una concesión condicionada a un compromiso verificable."
+      },
+      {
+        "topic": "التفاوض",
+        "prompt": "Reformula una petición demasiado exigente para facilitar un acuerdo."
+      },
+      {
+        "topic": "التفاوض",
+        "prompt": "Explica cuándo conviene abandonar una negociación sin romper la relación."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Debate si las notas numéricas reflejan el aprendizaje real."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Defiende o cuestiona la obligatoriedad de las prácticas profesionales."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Propón una respuesta al abandono escolar temprano."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Compara la formación generalista y la especialización temprana."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Examina si la tecnología en clase mejora siempre el rendimiento."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Argumenta cómo evaluar el trabajo individual en proyectos grupales."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Debate la conveniencia de limitar los deberes escolares."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Justifica cambios en la formación de docentes."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Propón criterios equitativos para asignar becas."
+      },
+      {
+        "topic": "التعليم",
+        "prompt": "Evalúa la enseñanza de pensamiento crítico frente a la memorización."
+      },
+      {
+        "topic": "الإعلام",
+        "prompt": "Analiza la diferencia entre informar y persuadir en una noticia."
+      },
+      {
+        "topic": "الإعلام",
+        "prompt": "Refuta una afirmación viral usando un ejemplo hipotético de evidencia."
+      },
+      {
+        "topic": "الإعلام",
+        "prompt": "Debate la responsabilidad de plataformas ante información falsa."
+      },
+      {
+        "topic": "الإعلام",
+        "prompt": "Examina si los medios deben publicar detalles de la vida privada de figuras públicas."
+      },
+      {
+        "topic": "الإعلام",
+        "prompt": "Defiende la pluralidad de fuentes frente al consumo de un solo medio."
+      },
+      {
+        "topic": "الإعلام",
+        "prompt": "Propón una rectificación pública ante un dato erróneo publicado."
+      },
+      {
+        "topic": "الإعلام",
+        "prompt": "Compara un titular neutral con otro sensacionalista inventado."
+      },
+      {
+        "topic": "الإعلام",
+        "prompt": "Discute el efecto de los algoritmos sobre la diversidad de opiniones."
+      },
+      {
+        "topic": "الإعلام",
+        "prompt": "Evalúa los riesgos de financiar noticias exclusivamente con publicidad."
+      },
+      {
+        "topic": "الإعلام",
+        "prompt": "Explica cómo distinguir una encuesta fiable de otra poco representativa."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Defiende una evaluación del rendimiento basada en resultados y no en horas."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Explica cómo delegarías una tarea compleja sin perder control."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Resuelve una disputa sobre el reconocimiento del trabajo de un equipo."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Debate la conveniencia de contratar por competencias en vez de titulaciones."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Propón un plan para reducir la rotación de empleados."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Negocia la adaptación de un puesto para facilitar la conciliación."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Evalúa un programa de formación que no alcanza sus objetivos."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Argumenta a favor de promover a un candidato interno frente a contratar fuera."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Explica cómo comunicarías un cambio organizativo impopular."
+      },
+      {
+        "topic": "العمل",
+        "prompt": "Debate si los incentivos individuales pueden perjudicar la cooperación."
+      },
+      {
+        "topic": "العلاقات والقيم",
+        "prompt": "Responde a una crítica injusta sin caer en un ataque personal."
+      },
+      {
+        "topic": "العلاقات والقيم",
+        "prompt": "Discute si siempre es preferible decir toda la verdad."
+      },
+      {
+        "topic": "العلاقات والقيم",
+        "prompt": "Defiende la necesidad de establecer límites en una amistad."
+      },
+      {
+        "topic": "العلاقات والقيم",
+        "prompt": "Analiza el papel de la empatía cuando no compartes una opinión."
+      },
+      {
+        "topic": "العلاقات والقيم",
+        "prompt": "Propón un acuerdo en una familia con expectativas contrapuestas."
+      },
+      {
+        "topic": "العلاقات والقيم",
+        "prompt": "Debate si el éxito depende más del esfuerzo o de las circunstancias."
+      },
+      {
+        "topic": "العلاقات والقيم",
+        "prompt": "Explica cómo aceptarías una disculpa sin olvidar el daño."
+      },
+      {
+        "topic": "العلاقات والقيم",
+        "prompt": "Argumenta si es razonable mantener contacto con alguien que te decepcionó."
+      },
+      {
+        "topic": "العلاقات والقيم",
+        "prompt": "Examina cómo influye la presión social en las decisiones personales."
+      },
+      {
+        "topic": "العلاقات والقيم",
+        "prompt": "Defiende el derecho a cambiar de opinión ante nuevas pruebas."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Debate si las obras artísticas deben interpretarse en su contexto histórico."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Defiende la financiación pública de actividades culturales minoritarias."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Analiza cómo la globalización transforma las tradiciones locales."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Compara el doblaje y el subtitulado desde la perspectiva cultural."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Propón un programa para acercar los museos a los jóvenes."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Discute si proteger una lengua minoritaria limita otras prioridades."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Evalúa el impacto de las reseñas en el éxito de una obra."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Argumenta cómo evitar estereotipos en una campaña turística."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Examina la relación entre identidad y gastronomía."
+      },
+      {
+        "topic": "الثقافة",
+        "prompt": "Negocia un programa cultural que represente sensibilidades distintas."
+      }
+    ]
+  },
+  "C1": {
+    "vocab": [
+      {
+        "es": "pertinencia",
+        "ar": "ملاءمة"
+      },
+      {
+        "es": "rigor",
+        "ar": "صرامة منهجية"
+      },
+      {
+        "es": "hallazgo",
+        "ar": "نتيجة بحثية"
+      },
+      {
+        "es": "hipótesis",
+        "ar": "فرضية"
+      },
+      {
+        "es": "inferir",
+        "ar": "يستنتج"
+      },
+      {
+        "es": "corroborar",
+        "ar": "يؤكد بالأدلة"
+      },
+      {
+        "es": "refutar",
+        "ar": "يفند"
+      },
+      {
+        "es": "extrapolar",
+        "ar": "يستقرئ خارج النطاق"
+      },
+      {
+        "es": "generalización",
+        "ar": "تعميم"
+      },
+      {
+        "es": "replicabilidad",
+        "ar": "قابلية التكرار"
+      },
+      {
+        "es": "subyacente",
+        "ar": "كامن"
+      },
+      {
+        "es": "inherente",
+        "ar": "متأصل"
+      },
+      {
+        "es": "concomitante",
+        "ar": "مصاحب"
+      },
+      {
+        "es": "incipiente",
+        "ar": "ناشئ"
+      },
+      {
+        "es": "acuciante",
+        "ar": "ملحّ"
+      },
+      {
+        "es": "ineludible",
+        "ar": "لا مفر منه"
+      },
+      {
+        "es": "fehaciente",
+        "ar": "موثوق الإثبات"
+      },
+      {
+        "es": "plausible",
+        "ar": "معقول"
+      },
+      {
+        "es": "controvertido",
+        "ar": "مثير للجدل"
+      },
+      {
+        "es": "dispar",
+        "ar": "متباين"
+      },
+      {
+        "es": "gobernanza",
+        "ar": "حوكمة"
+      },
+      {
+        "es": "rendición de cuentas",
+        "ar": "مساءلة"
+      },
+      {
+        "es": "transparencia",
+        "ar": "شفافية"
+      },
+      {
+        "es": "legitimidad",
+        "ar": "شرعية"
+      },
+      {
+        "es": "marco normativo",
+        "ar": "إطار تنظيمي"
+      },
+      {
+        "es": "jurisdicción",
+        "ar": "اختصاص قضائي"
+      },
+      {
+        "es": "ratificación",
+        "ar": "تصديق رسمي"
+      },
+      {
+        "es": "derogación",
+        "ar": "إلغاء تشريع"
+      },
+      {
+        "es": "salvaguardia",
+        "ar": "ضمانة وقائية"
+      },
+      {
+        "es": "arbitraje",
+        "ar": "تحكيم"
+      },
+      {
+        "es": "cohesión",
+        "ar": "تماسك"
+      },
+      {
+        "es": "estratificación",
+        "ar": "تقسيم طبقي"
+      },
+      {
+        "es": "precariedad",
+        "ar": "هشاشة معيشية"
+      },
+      {
+        "es": "arraigo",
+        "ar": "تجذر"
+      },
+      {
+        "es": "estigmatización",
+        "ar": "وصم"
+      },
+      {
+        "es": "segregación",
+        "ar": "فصل اجتماعي"
+      },
+      {
+        "es": "hegemonía",
+        "ar": "هيمنة"
+      },
+      {
+        "es": "idiosincrasia",
+        "ar": "خصوصية مميزة"
+      },
+      {
+        "es": "asimilación",
+        "ar": "استيعاب ثقافي"
+      },
+      {
+        "es": "aculturación",
+        "ar": "تثاقف"
+      },
+      {
+        "es": "externalidad",
+        "ar": "أثر خارجي"
+      },
+      {
+        "es": "solvencia",
+        "ar": "ملاءة مالية"
+      },
+      {
+        "es": "liquidez",
+        "ar": "سيولة"
+      },
+      {
+        "es": "amortización",
+        "ar": "إطفاء الدين"
+      },
+      {
+        "es": "volatilidad",
+        "ar": "تقلبات"
+      },
+      {
+        "es": "especulación",
+        "ar": "مضاربة"
+      },
+      {
+        "es": "fiscalidad",
+        "ar": "نظام ضريبي"
+      },
+      {
+        "es": "redistribución",
+        "ar": "إعادة توزيع"
+      },
+      {
+        "es": "gravamen",
+        "ar": "عبء ضريبي"
+      },
+      {
+        "es": "morosidad",
+        "ar": "تأخر في السداد"
+      },
+      {
+        "es": "contingencia",
+        "ar": "طارئ محتمل"
+      },
+      {
+        "es": "protocolo",
+        "ar": "بروتوكول"
+      },
+      {
+        "es": "cuello de botella",
+        "ar": "عنق زجاجة"
+      },
+      {
+        "es": "trazabilidad",
+        "ar": "قابلية التتبع"
+      },
+      {
+        "es": "escalabilidad",
+        "ar": "قابلية التوسع"
+      },
+      {
+        "es": "interoperabilidad",
+        "ar": "قابلية التشغيل البيني"
+      },
+      {
+        "es": "optimización",
+        "ar": "تحسين أمثل"
+      },
+      {
+        "es": "priorización",
+        "ar": "ترتيب الأولويات"
+      },
+      {
+        "es": "asignación",
+        "ar": "تخصيص"
+      },
+      {
+        "es": "despliegue",
+        "ar": "نشر تشغيلي"
+      },
+      {
+        "es": "enfoque",
+        "ar": "مقاربة"
+      },
+      {
+        "es": "paradigma",
+        "ar": "نموذج فكري"
+      },
+      {
+        "es": "constructo",
+        "ar": "بناء نظري"
+      },
+      {
+        "es": "discrepancia",
+        "ar": "تباين"
+      },
+      {
+        "es": "ambigüedad",
+        "ar": "غموض"
+      },
+      {
+        "es": "dicotomía",
+        "ar": "ثنائية متقابلة"
+      },
+      {
+        "es": "convergencia",
+        "ar": "تقارب"
+      },
+      {
+        "es": "disyuntiva",
+        "ar": "مفترق خيارات"
+      },
+      {
+        "es": "causalidad",
+        "ar": "علاقة سببية"
+      },
+      {
+        "es": "correlación",
+        "ar": "ارتباط إحصائي"
+      },
+      {
+        "es": "eludir",
+        "ar": "يتفادى"
+      },
+      {
+        "es": "aducir",
+        "ar": "يسوق حجة"
+      },
+      {
+        "es": "esgrimir",
+        "ar": "يشهر حجة"
+      },
+      {
+        "es": "menoscabar",
+        "ar": "ينتقص من"
+      },
+      {
+        "es": "propiciar",
+        "ar": "يهيئ لحدوث"
+      },
+      {
+        "es": "subsanar",
+        "ar": "يتدارك خللاً"
+      },
+      {
+        "es": "acotar",
+        "ar": "يحدد نطاق"
+      },
+      {
+        "es": "prescindir",
+        "ar": "يستغني عن"
+      },
+      {
+        "es": "dirimir",
+        "ar": "يفصل في نزاع"
+      },
+      {
+        "es": "conjeturar",
+        "ar": "يخمن"
+      },
+      {
+        "es": "retórica",
+        "ar": "بلاغة خطابية"
+      },
+      {
+        "es": "coherencia",
+        "ar": "اتساق منطقي"
+      },
+      {
+        "es": "cohesión textual",
+        "ar": "ترابط نصي"
+      },
+      {
+        "es": "registro",
+        "ar": "سجل لغوي"
+      },
+      {
+        "es": "connotación",
+        "ar": "إيحاء دلالي"
+      },
+      {
+        "es": "implícito",
+        "ar": "ضمني"
+      },
+      {
+        "es": "interlocutor",
+        "ar": "طرف الحوار"
+      },
+      {
+        "es": "énfasis",
+        "ar": "توكيد"
+      },
+      {
+        "es": "digresión",
+        "ar": "استطراد"
+      },
+      {
+        "es": "paráfrasis",
+        "ar": "إعادة صياغة"
+      },
+      {
+        "es": "detrimento",
+        "ar": "انتقاص"
+      },
+      {
+        "es": "índole",
+        "ar": "طبيعة"
+      },
+      {
+        "es": "calado",
+        "ar": "عمق الأثر"
+      },
+      {
+        "es": "alcance",
+        "ar": "نطاق"
+      },
+      {
+        "es": "repercusión",
+        "ar": "تداعيات"
+      },
+      {
+        "es": "envergadura",
+        "ar": "ضخامة"
+      },
+      {
+        "es": "umbral",
+        "ar": "عتبة"
+      },
+      {
+        "es": "disposición",
+        "ar": "حكم أو مادة تنظيمية"
+      },
+      {
+        "es": "contratiempo",
+        "ar": "عائق طارئ"
+      },
+      {
+        "es": "prerrogativa",
+        "ar": "امتياز خاص"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "البحث العلمي",
+        "prompt": "Cuestiona la inferencia causal de un estudio puramente observacional."
+      },
+      {
+        "topic": "البحث العلمي",
+        "prompt": "Defiende la necesidad de replicar un hallazgo antes de modificar una práctica."
+      },
+      {
+        "topic": "البحث العلمي",
+        "prompt": "Explica a un público no especializado qué implica un intervalo de confianza amplio."
+      },
+      {
+        "topic": "البحث العلمي",
+        "prompt": "Discute si una muestra de conveniencia permite extrapolar resultados."
+      },
+      {
+        "topic": "البحث العلمي",
+        "prompt": "Reconoce limitaciones metodológicas sin invalidar toda una investigación."
+      },
+      {
+        "topic": "البحث العلمي",
+        "prompt": "Responde a un revisor que pide análisis que exceden el alcance del estudio."
+      },
+      {
+        "topic": "البحث العلمي",
+        "prompt": "Distingue entre relevancia estadística y relevancia práctica ante un comité."
+      },
+      {
+        "topic": "البحث العلمي",
+        "prompt": "Propón cómo comunicar resultados preliminares sin generar falsas expectativas."
+      },
+      {
+        "topic": "البحث العلمي",
+        "prompt": "Justifica la elección de un diseño cualitativo ante un evaluador escéptico."
+      },
+      {
+        "topic": "البحث العلمي",
+        "prompt": "Sintetiza dos conclusiones aparentemente contradictorias sin forzar consenso."
+      },
+      {
+        "topic": "الإدارة والحوكمة",
+        "prompt": "Defiende un mecanismo de rendición de cuentas que no paralice la toma de decisiones."
+      },
+      {
+        "topic": "الإدارة والحوكمة",
+        "prompt": "Examina la tensión entre transparencia institucional y confidencialidad legítima."
+      },
+      {
+        "topic": "الإدارة والحوكمة",
+        "prompt": "Formula una recomendación ante un conflicto de intereses no declarado."
+      },
+      {
+        "topic": "الإدارة والحوكمة",
+        "prompt": "Propón cómo revisar una norma que produce efectos no previstos."
+      },
+      {
+        "topic": "الإدارة والحوكمة",
+        "prompt": "Justifica ante un consejo directivo el aplazamiento de una iniciativa costosa."
+      },
+      {
+        "topic": "الإدارة والحوكمة",
+        "prompt": "Analiza si una institución pierde legitimidad cuando incumple sus propios principios."
+      },
+      {
+        "topic": "الإدارة والحوكمة",
+        "prompt": "Diseña una consulta pública que no favorezca solo a los grupos más organizados."
+      },
+      {
+        "topic": "الإدارة والحوكمة",
+        "prompt": "Explica cómo delimitar competencias entre organismos con funciones solapadas."
+      },
+      {
+        "topic": "الإدارة والحوكمة",
+        "prompt": "Argumenta cuándo una excepción normativa puede estar justificada."
+      },
+      {
+        "topic": "الإدارة والحوكمة",
+        "prompt": "Responde a un informe crítico asumiendo responsabilidades sin atribuir culpas infundadas."
+      },
+      {
+        "topic": "السياسات الاجتماعية",
+        "prompt": "Examina cómo la precariedad intergeneracional condiciona las expectativas de futuro."
+      },
+      {
+        "topic": "السياسات الاجتماعية",
+        "prompt": "Matiza la idea de que la integración exige abandonar la identidad de origen."
+      },
+      {
+        "topic": "السياسات الاجتماعية",
+        "prompt": "Propón indicadores para evaluar la cohesión social sin reducirla a un solo dato."
+      },
+      {
+        "topic": "السياسات الاجتماعية",
+        "prompt": "Analiza el efecto estigmatizador de ciertas etiquetas administrativas."
+      },
+      {
+        "topic": "السياسات الاجتماعية",
+        "prompt": "Discute el equilibrio entre políticas universales y prestaciones focalizadas."
+      },
+      {
+        "topic": "السياسات الاجتماعية",
+        "prompt": "Examina cómo el diseño urbano puede perpetuar segregación residencial."
+      },
+      {
+        "topic": "السياسات الاجتماعية",
+        "prompt": "Formula una respuesta ante discursos que confunden diversidad con fragmentación."
+      },
+      {
+        "topic": "السياسات الاجتماعية",
+        "prompt": "Defiende la inversión en prevención social aunque sus beneficios sean difíciles de medir."
+      },
+      {
+        "topic": "السياسات الاجتماعية",
+        "prompt": "Contrasta explicaciones estructurales e individuales de la exclusión social."
+      },
+      {
+        "topic": "السياسات الاجتماعية",
+        "prompt": "Propón medidas para facilitar el arraigo de comunidades desplazadas."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "prompt": "Explica cómo internalizar una externalidad sin trasladar todo el coste al consumidor."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "prompt": "Examina por qué una empresa solvente puede sufrir falta de liquidez."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "prompt": "Justifica una estrategia de inversión ante un escenario de alta volatilidad."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "prompt": "Discute las consecuencias distributivas de una reforma fiscal hipotética."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "prompt": "Formula una advertencia sobre los incentivos perversos de un subsidio mal diseñado."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "prompt": "Argumenta cuándo una pérdida a corto plazo puede resultar estratégicamente razonable."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "prompt": "Analiza las limitaciones de emplear el PIB como único indicador de bienestar."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "prompt": "Negocia la reestructuración de una deuda con acreedores de intereses divergentes."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "prompt": "Examina el dilema entre proteger sectores emergentes y preservar la competencia."
+      },
+      {
+        "topic": "الاقتصاد المتقدم",
+        "prompt": "Explica cómo diferenciarías un problema coyuntural de uno estructural en una empresa."
+      },
+      {
+        "topic": "المخاطر والتخطيط",
+        "prompt": "Prioriza tres proyectos cuando todos alegan una urgencia equivalente."
+      },
+      {
+        "topic": "المخاطر والتخطيط",
+        "prompt": "Defiende un plan de contingencia frente a una amenaza poco probable pero grave."
+      },
+      {
+        "topic": "المخاطر والتخطيط",
+        "prompt": "Explica cómo detectarías un cuello de botella en un proceso con múltiples responsables."
+      },
+      {
+        "topic": "المخاطر والتخطيط",
+        "prompt": "Comunica a usuarios una interrupción de servicio evitando promesas imposibles."
+      },
+      {
+        "topic": "المخاطر والتخطيط",
+        "prompt": "Propón indicadores para distinguir una mejora real de un cambio meramente aparente."
+      },
+      {
+        "topic": "المخاطر والتخطيط",
+        "prompt": "Negocia un despliegue gradual ante la resistencia de un equipo técnico."
+      },
+      {
+        "topic": "المخاطر والتخطيط",
+        "prompt": "Evalúa cuándo conviene invertir en redundancia operativa."
+      },
+      {
+        "topic": "المخاطر والتخطيط",
+        "prompt": "Defiende la revisión de un procedimiento que cumple formalmente sus objetivos pero genera errores."
+      },
+      {
+        "topic": "المخاطر والتخطيط",
+        "prompt": "Explica cómo preservar la trazabilidad de decisiones tomadas bajo presión."
+      },
+      {
+        "topic": "المخاطر والتخطيط",
+        "prompt": "Argumenta cuándo sería prudente detener un proyecto pese a la inversión ya realizada."
+      },
+      {
+        "topic": "الفلسفة والمنهج",
+        "prompt": "Examina una dicotomía entre razón y emoción y señala sus límites."
+      },
+      {
+        "topic": "الفلسفة والمنهج",
+        "prompt": "Distingue una explicación descriptiva de una justificación normativa."
+      },
+      {
+        "topic": "الفلسفة والمنهج",
+        "prompt": "Cuestiona la pretensión de neutralidad absoluta de una clasificación."
+      },
+      {
+        "topic": "الفلسفة والمنهج",
+        "prompt": "Explica por qué una hipótesis no falsable plantea dificultades metodológicas."
+      },
+      {
+        "topic": "الفلسفة والمنهج",
+        "prompt": "Reconcilia dos enfoques que parten de unidades de análisis distintas."
+      },
+      {
+        "topic": "الفلسفة والمنهج",
+        "prompt": "Defiende una postura provisional sin presentarla como verdad definitiva."
+      },
+      {
+        "topic": "الفلسفة والمنهج",
+        "prompt": "Analiza la diferencia entre incertidumbre y desconocimiento radical."
+      },
+      {
+        "topic": "الفلسفة والمنهج",
+        "prompt": "Discute si una definición operacional puede agotar un concepto complejo."
+      },
+      {
+        "topic": "الفلسفة والمنهج",
+        "prompt": "Identifica supuestos tácitos en la afirmación de que todo progreso es cuantificable."
+      },
+      {
+        "topic": "الفلسفة والمنهج",
+        "prompt": "Reformula una pregunta de investigación que presupone su propia respuesta."
+      },
+      {
+        "topic": "التواصل المهني",
+        "prompt": "Declina una petición institucional sin cerrar futuras vías de colaboración."
+      },
+      {
+        "topic": "التواصل المهني",
+        "prompt": "Interrumpe cortésmente una exposición que se desvía del orden del día."
+      },
+      {
+        "topic": "التواصل المهني",
+        "prompt": "Rectifica una afirmación propia ante un auditorio sin perder credibilidad."
+      },
+      {
+        "topic": "التواصل المهني",
+        "prompt": "Explica a un cliente por qué una expectativa contractual resulta inviable."
+      },
+      {
+        "topic": "التواصل المهني",
+        "prompt": "Presenta una objeción delicada ante superiores sin diluir el mensaje."
+      },
+      {
+        "topic": "التواصل المهني",
+        "prompt": "Solicita una aclaración cuando una instrucción admite interpretaciones incompatibles."
+      },
+      {
+        "topic": "التواصل المهني",
+        "prompt": "Reconduce una reunión dominada por una sola persona."
+      },
+      {
+        "topic": "التواصل المهني",
+        "prompt": "Traduce jerga técnica a un registro comprensible para familias."
+      },
+      {
+        "topic": "التواصل المهني",
+        "prompt": "Resume una discusión extensa diferenciando acuerdos y asuntos pendientes."
+      },
+      {
+        "topic": "التواصل المهني",
+        "prompt": "Adapta una crítica formal al tono de una conversación privada."
+      },
+      {
+        "topic": "الإعلام والخطاب",
+        "prompt": "Identifica el supuesto ideológico implícito en un eslogan inventado."
+      },
+      {
+        "topic": "الإعلام والخطاب",
+        "prompt": "Analiza cómo una selección de imágenes puede alterar la percepción de un hecho."
+      },
+      {
+        "topic": "الإعلام والخطاب",
+        "prompt": "Explica el efecto de omitir el denominador al presentar una cifra."
+      },
+      {
+        "topic": "الإعلام والخطاب",
+        "prompt": "Distingue una entrevista de investigación de una intervención promocional."
+      },
+      {
+        "topic": "الإعلام والخطاب",
+        "prompt": "Reformula un comunicado ambiguo para impedir interpretaciones engañosas."
+      },
+      {
+        "topic": "الإعلام والخطاب",
+        "prompt": "Discute cuándo citar una declaración fuera de contexto distorsiona su sentido."
+      },
+      {
+        "topic": "الإعلام والخطاب",
+        "prompt": "Analiza el uso de metáforas bélicas al describir problemas sociales."
+      },
+      {
+        "topic": "الإعلام والخطاب",
+        "prompt": "Defiende la publicación de una corrección con visibilidad proporcional al error."
+      },
+      {
+        "topic": "الإعلام والخطاب",
+        "prompt": "Examina cómo la repetición de una afirmación puede afectar su credibilidad percibida."
+      },
+      {
+        "topic": "الإعلام والخطاب",
+        "prompt": "Compara las consecuencias de un silencio estratégico y una respuesta evasiva."
+      },
+      {
+        "topic": "الثقافة والهوية",
+        "prompt": "Explica por qué una traducción literal puede borrar una connotación cultural."
+      },
+      {
+        "topic": "الثقافة والهوية",
+        "prompt": "Examina la relación entre prestigio lingüístico y jerarquías sociales."
+      },
+      {
+        "topic": "الثقافة والهوية",
+        "prompt": "Analiza el riesgo de convertir tradiciones vivas en objetos de exhibición."
+      },
+      {
+        "topic": "الثقافة والهوية",
+        "prompt": "Discute cómo la memoria colectiva selecciona determinados episodios del pasado."
+      },
+      {
+        "topic": "الثقافة والهوية",
+        "prompt": "Propón una manera de contextualizar una obra controvertida en una exposición."
+      },
+      {
+        "topic": "الثقافة والهوية",
+        "prompt": "Matiza la oposición entre cultura popular y cultura académica."
+      },
+      {
+        "topic": "الثقافة والهوية",
+        "prompt": "Argumenta a favor de preservar archivos comunitarios sin imponer una narrativa única."
+      },
+      {
+        "topic": "الثقافة والهوية",
+        "prompt": "Explica cómo la ironía puede fracasar entre interlocutores de culturas distintas."
+      },
+      {
+        "topic": "الثقافة والهوية",
+        "prompt": "Examina cuándo la apropiación de un símbolo puede resultar problemática."
+      },
+      {
+        "topic": "الثقافة والهوية",
+        "prompt": "Defiende una política lingüística que proteja la diversidad sin limitar el acceso a servicios."
+      },
+      {
+        "topic": "الأخلاق والقرار",
+        "prompt": "Discute cuándo una decisión eficiente puede ser éticamente cuestionable."
+      },
+      {
+        "topic": "الأخلاق والقرار",
+        "prompt": "Examina la tensión entre proteger a un grupo y respetar su autonomía."
+      },
+      {
+        "topic": "الأخلاق والقرار",
+        "prompt": "Argumenta por qué la buena intención no basta para justificar una intervención."
+      },
+      {
+        "topic": "الأخلاق والقرار",
+        "prompt": "Formula criterios para distribuir un recurso indivisible entre candidatos equivalentes."
+      },
+      {
+        "topic": "الأخلاق والقرار",
+        "prompt": "Responde a una acusación de doble rasero aportando distinciones pertinentes."
+      },
+      {
+        "topic": "الأخلاق والقرار",
+        "prompt": "Debate si la responsabilidad colectiva exime de la responsabilidad individual."
+      },
+      {
+        "topic": "الأخلاق والقرار",
+        "prompt": "Explica por qué un consentimiento formal puede no ser plenamente informado."
+      },
+      {
+        "topic": "الأخلاق والقرار",
+        "prompt": "Defiende la revisión de una decisión legítima cuando cambian sus consecuencias."
+      },
+      {
+        "topic": "الأخلاق والقرار",
+        "prompt": "Examina los límites de una disculpa institucional sin reparación material."
+      },
+      {
+        "topic": "الأخلاق والقرار",
+        "prompt": "Propón una respuesta cuando cumplir una promesa perjudicaría injustamente a terceros."
+      }
+    ]
+  },
+  "C2": {
+    "vocab": [
+      {
+        "es": "acerbo",
+        "ar": "لاذع"
+      },
+      {
+        "es": "adusto",
+        "ar": "عبوس"
+      },
+      {
+        "es": "anodino",
+        "ar": "عديم الأثر"
+      },
+      {
+        "es": "apócrifo",
+        "ar": "منحول"
+      },
+      {
+        "es": "baladí",
+        "ar": "تافه"
+      },
+      {
+        "es": "contumaz",
+        "ar": "معاند"
+      },
+      {
+        "es": "diáfano",
+        "ar": "شفاف واضح"
+      },
+      {
+        "es": "espurio",
+        "ar": "زائف الأصل"
+      },
+      {
+        "es": "fútil",
+        "ar": "عديم الجدوى"
+      },
+      {
+        "es": "inane",
+        "ar": "فارغ المضمون"
+      },
+      {
+        "es": "ignoto",
+        "ar": "مجهول"
+      },
+      {
+        "es": "inmarcesible",
+        "ar": "لا يذبل"
+      },
+      {
+        "es": "inveterado",
+        "ar": "راسخ منذ زمن"
+      },
+      {
+        "es": "lacónico",
+        "ar": "موجز جداً"
+      },
+      {
+        "es": "nimio",
+        "ar": "ضئيل الأهمية"
+      },
+      {
+        "es": "obsecuente",
+        "ar": "متملق خاضع"
+      },
+      {
+        "es": "parco",
+        "ar": "قليل الكلام"
+      },
+      {
+        "es": "prístino",
+        "ar": "أصلي نقي"
+      },
+      {
+        "es": "sesudo",
+        "ar": "رصين عميق التفكير"
+      },
+      {
+        "es": "veleidoso",
+        "ar": "متقلب الهوى"
+      },
+      {
+        "es": "aquiescencia",
+        "ar": "قبول ضمني"
+      },
+      {
+        "es": "atavismo",
+        "ar": "عودة لسمات قديمة"
+      },
+      {
+        "es": "celeridad",
+        "ar": "سرعة الإنجاز"
+      },
+      {
+        "es": "conculcación",
+        "ar": "انتهاك حق"
+      },
+      {
+        "es": "connivencia",
+        "ar": "تواطؤ"
+      },
+      {
+        "es": "desidia",
+        "ar": "إهمال وتراخٍ"
+      },
+      {
+        "es": "dicterio",
+        "ar": "عبارة شتم"
+      },
+      {
+        "es": "estulticia",
+        "ar": "حماقة"
+      },
+      {
+        "es": "execración",
+        "ar": "إدانة شديدة"
+      },
+      {
+        "es": "lenidad",
+        "ar": "تساهل مفرط"
+      },
+      {
+        "es": "inquina",
+        "ar": "ضغينة"
+      },
+      {
+        "es": "inopia",
+        "ar": "عوز"
+      },
+      {
+        "es": "lenitivo",
+        "ar": "ما يخفف المعاناة"
+      },
+      {
+        "es": "malquerencia",
+        "ar": "عداوة"
+      },
+      {
+        "es": "oprobio",
+        "ar": "عار"
+      },
+      {
+        "es": "panegírico",
+        "ar": "مديح بليغ"
+      },
+      {
+        "es": "parvedad",
+        "ar": "قلة المقدار"
+      },
+      {
+        "es": "perentoriedad",
+        "ar": "إلحاح لا يقبل التأجيل"
+      },
+      {
+        "es": "solaz",
+        "ar": "ترويح"
+      },
+      {
+        "es": "vituperio",
+        "ar": "ذم شديد"
+      },
+      {
+        "es": "abjurar",
+        "ar": "يتبرأ من معتقد"
+      },
+      {
+        "es": "abrogar",
+        "ar": "يلغي قانوناً"
+      },
+      {
+        "es": "amalgamar",
+        "ar": "يمزج"
+      },
+      {
+        "es": "apostillar",
+        "ar": "يضيف تعليقاً"
+      },
+      {
+        "es": "aquilatar",
+        "ar": "يمحص القيمة"
+      },
+      {
+        "es": "arrogarse",
+        "ar": "ينتحل صلاحية"
+      },
+      {
+        "es": "cohonestar",
+        "ar": "يكسو فعلاً قبيحاً بمظهر مشروع"
+      },
+      {
+        "es": "desentrañar",
+        "ar": "يكشف خفايا"
+      },
+      {
+        "es": "desvirtuar",
+        "ar": "يحرف الجوهر"
+      },
+      {
+        "es": "escarnecer",
+        "ar": "يسخر بإهانة"
+      },
+      {
+        "es": "exculpar",
+        "ar": "يبرئ"
+      },
+      {
+        "es": "expurgar",
+        "ar": "ينقي بالحذف"
+      },
+      {
+        "es": "granjearse",
+        "ar": "يكسب لنفسه"
+      },
+      {
+        "es": "increpar",
+        "ar": "يوبخ بشدة"
+      },
+      {
+        "es": "interpelar",
+        "ar": "يستجوب أو يخاطب مطالباً برد"
+      },
+      {
+        "es": "preconizar",
+        "ar": "يدعو إلى"
+      },
+      {
+        "es": "proscribir",
+        "ar": "يحظر"
+      },
+      {
+        "es": "recusar",
+        "ar": "يطعن في أهلية محكّم"
+      },
+      {
+        "es": "rehuir",
+        "ar": "يتحاشى"
+      },
+      {
+        "es": "tergiversar",
+        "ar": "يحرف المعنى"
+      },
+      {
+        "es": "aporía",
+        "ar": "مأزق استدلالي"
+      },
+      {
+        "es": "antífrasis",
+        "ar": "استعمال اللفظ بعكس معناه"
+      },
+      {
+        "es": "anáfora",
+        "ar": "تكرار في بداية العبارات"
+      },
+      {
+        "es": "zeugma",
+        "ar": "حذف لفظ مشترك لدلالة المذكور عليه"
+      },
+      {
+        "es": "metonimia",
+        "ar": "مجاز مرسل"
+      },
+      {
+        "es": "sinécdoque",
+        "ar": "مجاز الجزء والكل"
+      },
+      {
+        "es": "eufemismo",
+        "ar": "تلطيف التعبير"
+      },
+      {
+        "es": "disfemismo",
+        "ar": "تعبير تقبيحي"
+      },
+      {
+        "es": "oxímoron",
+        "ar": "جمع متناقضين"
+      },
+      {
+        "es": "prosopopeya",
+        "ar": "تشخيص بلاغي"
+      },
+      {
+        "es": "dar gato por liebre",
+        "ar": "يغش في البيع"
+      },
+      {
+        "es": "tirar la toalla",
+        "ar": "يستسلم"
+      },
+      {
+        "es": "estar entre la espada y la pared",
+        "ar": "يواجه خيارين صعبين"
+      },
+      {
+        "es": "poner el dedo en la llaga",
+        "ar": "يلمس موضع المشكلة المؤلم"
+      },
+      {
+        "es": "buscar tres pies al gato",
+        "ar": "يعقد الأمر بلا داع"
+      },
+      {
+        "es": "hacer de tripas corazón",
+        "ar": "يتشجع رغم الخوف"
+      },
+      {
+        "es": "poner pies en polvorosa",
+        "ar": "يلوذ بالفرار"
+      },
+      {
+        "es": "no dar puntada sin hilo",
+        "ar": "يتصرف بحساب ومقصد"
+      },
+      {
+        "es": "arrimar el ascua a su sardina",
+        "ar": "يستغل الأمر لمصلحته"
+      },
+      {
+        "es": "llevarse el gato al agua",
+        "ar": "يظفر بالمطلوب"
+      },
+      {
+        "es": "poner en tela de juicio",
+        "ar": "يشكك في صحة أمر"
+      },
+      {
+        "es": "hacer caso omiso",
+        "ar": "يتجاهل"
+      },
+      {
+        "es": "venir a colación",
+        "ar": "يأتي في سياق الحديث"
+      },
+      {
+        "es": "sentar un precedente",
+        "ar": "يرسي سابقة"
+      },
+      {
+        "es": "dar carta blanca",
+        "ar": "يمنح حرية تصرف كاملة"
+      },
+      {
+        "es": "poner coto",
+        "ar": "يضع حداً"
+      },
+      {
+        "es": "dejar en entredicho",
+        "ar": "يضع موضع شك"
+      },
+      {
+        "es": "hacer mella",
+        "ar": "يترك أثراً عميقاً"
+      },
+      {
+        "es": "dar al traste con",
+        "ar": "يطيح بـ"
+      },
+      {
+        "es": "tomar cartas en el asunto",
+        "ar": "يتدخل لمعالجة الأمر"
+      },
+      {
+        "es": "acerbidad",
+        "ar": "حدة وقسوة"
+      },
+      {
+        "es": "circunloquio",
+        "ar": "كلام ملتف"
+      },
+      {
+        "es": "diatriba",
+        "ar": "هجوم لفظي لاذع"
+      },
+      {
+        "es": "elipsis",
+        "ar": "حذف لغوي"
+      },
+      {
+        "es": "epítome",
+        "ar": "خلاصة أو نموذج مجسد"
+      },
+      {
+        "es": "exordio",
+        "ar": "مقدمة خطاب"
+      },
+      {
+        "es": "improperio",
+        "ar": "إهانة لفظية"
+      },
+      {
+        "es": "perorata",
+        "ar": "خطاب طويل ممل"
+      },
+      {
+        "es": "prolegómeno",
+        "ar": "تمهيد بحثي"
+      },
+      {
+        "es": "prurito",
+        "ar": "رغبة ملحة"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "البلاغة والأسلوب",
+        "prompt": "Transforma una reprimenda áspera en una advertencia diplomática que conserve su gravedad."
+      },
+      {
+        "topic": "البلاغة والأسلوب",
+        "prompt": "Construye una antítesis sobre la diferencia entre autoridad y autoritarismo."
+      },
+      {
+        "topic": "البلاغة والأسلوب",
+        "prompt": "Explica la ambivalencia de «Qué oportuno» cuando se pronuncia ante una interrupción."
+      },
+      {
+        "topic": "البلاغة والأسلوب",
+        "prompt": "Formula una concesión retórica que no implique aceptar la premisa contraria."
+      },
+      {
+        "topic": "البلاغة والأسلوب",
+        "prompt": "Reescribe una afirmación grandilocuente en un registro sobrio sin empobrecer su sentido."
+      },
+      {
+        "topic": "البلاغة والأسلوب",
+        "prompt": "Improvisa un exordio que capte interés sin recurrir a una anécdota sentimental."
+      },
+      {
+        "topic": "البلاغة والأسلوب",
+        "prompt": "Cierra una intervención con una imagen evocadora que no sustituya la argumentación."
+      },
+      {
+        "topic": "البلاغة والأسلوب",
+        "prompt": "Distingue una hipérbole humorística de una exageración manipuladora mediante ejemplos propios."
+      },
+      {
+        "topic": "البلاغة والأسلوب",
+        "prompt": "Usa una pregunta retórica para cuestionar una prioridad sin personalizar el reproche."
+      },
+      {
+        "topic": "البلاغة والأسلوب",
+        "prompt": "Reformula un elogio ambiguo para eliminar su posible lectura condescendiente."
+      },
+      {
+        "topic": "الدلالات الضمنية",
+        "prompt": "Interpreta qué puede implicar «Ya veremos» en una negociación y pide precisión sin presuponer rechazo."
+      },
+      {
+        "topic": "الدلالات الضمنية",
+        "prompt": "Explica cómo cambia el sentido de «No está mal» según la entonación y la situación."
+      },
+      {
+        "topic": "الدلالات الضمنية",
+        "prompt": "Responde a una insinuación de incompetencia sin convalidar su presupuesto."
+      },
+      {
+        "topic": "الدلالات الضمنية",
+        "prompt": "Distingue entre lo afirmado y lo presupuesto en «Hasta Marta lo entendió»."
+      },
+      {
+        "topic": "الدلالات الضمنية",
+        "prompt": "Aclara la posible ambigüedad de «No todos los informes son inútiles»."
+      },
+      {
+        "topic": "الدلالات الضمنية",
+        "prompt": "Explica cuándo el tratamiento de usted puede expresar distancia más que deferencia."
+      },
+      {
+        "topic": "الدلالات الضمنية",
+        "prompt": "Interpreta un silencio posterior a una petición y propone cómo comprobar su sentido."
+      },
+      {
+        "topic": "الدلالات الضمنية",
+        "prompt": "Construye un ejemplo en que una verdad literal induzca pragmáticamente a error."
+      },
+      {
+        "topic": "الدلالات الضمنية",
+        "prompt": "Responde a una falsa muestra de modestia sin exacerbar la tensión."
+      },
+      {
+        "topic": "الدلالات الضمنية",
+        "prompt": "Explica la diferencia pragmática entre «Te lo ruego» y «Te agradecería que lo hicieras»."
+      },
+      {
+        "topic": "المناظرات",
+        "prompt": "Desarma una pregunta capciosa identificando la premisa que pretende imponerte."
+      },
+      {
+        "topic": "المناظرات",
+        "prompt": "Refuta una analogía seductora señalando dónde deja de ser pertinente."
+      },
+      {
+        "topic": "المناظرات",
+        "prompt": "Concede la validez parcial de un argumento y explica por qué su conclusión no se sigue."
+      },
+      {
+        "topic": "المناظرات",
+        "prompt": "Responde a una objeción que desplaza el debate a un caso límite irrelevante."
+      },
+      {
+        "topic": "المناظرات",
+        "prompt": "Distingue una reducción al absurdo válida de una caricatura del argumento ajeno."
+      },
+      {
+        "topic": "المناظرات",
+        "prompt": "Detecta un cambio subrepticio en el significado de un término durante una discusión."
+      },
+      {
+        "topic": "المناظرات",
+        "prompt": "Explica por qué dos posiciones aparentemente excluyentes pueden coexistir bajo condiciones distintas."
+      },
+      {
+        "topic": "المناظرات",
+        "prompt": "Formula una réplica ante quien confunde ausencia de prueba con prueba de ausencia."
+      },
+      {
+        "topic": "المناظرات",
+        "prompt": "Reconstruye de forma caritativa un argumento contrario antes de objetarlo."
+      },
+      {
+        "topic": "المناظرات",
+        "prompt": "Cuestiona una apelación al sentido común sin menospreciar a quienes la sostienen."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "prompt": "Interpreta un narrador que se contradice y distingue ingenuidad de manipulación deliberada."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "prompt": "Explica cómo la elipsis narrativa altera la percepción del tiempo en un relato inventado."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "prompt": "Compara el efecto de una metáfora sostenida y una imagen aislada."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "prompt": "Analiza cómo un desenlace abierto puede reconfigurar la lectura del comienzo."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "prompt": "Defiende una interpretación no convencional aportando indicios textuales inventados."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "prompt": "Distingue la voz del autor de la perspectiva de un personaje moralmente cuestionable."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "prompt": "Examina cómo la alternancia de registros construye una crítica social en una escena ficticia."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "prompt": "Improvisa dos lecturas de una frase poética ambigua y justifica ambas."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "prompt": "Explica por qué una lectura biográfica no agota el sentido de una obra."
+      },
+      {
+        "topic": "الأدب والنقد",
+        "prompt": "Formula una reseña crítica que valore la intención estética sin confundirla con su logro."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "prompt": "Redacta oralmente una declaración conjunta que reconozca divergencias sin aparentar unanimidad."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "prompt": "Rechaza una exigencia formulada como condición innegociable y ofrece una salida honorable."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "prompt": "Media en una disputa donde ambas partes atribuyen sentidos distintos al mismo compromiso."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "prompt": "Explica cómo una fórmula deliberadamente ambigua puede facilitar un acuerdo y complicar su aplicación."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "prompt": "Propón una cláusula de salvaguardia que no vacíe de contenido una obligación."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "prompt": "Responde a una provocación pública preservando canales de diálogo privado."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "prompt": "Defiende un aplazamiento de decisión sin transmitir una impresión de debilidad."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "prompt": "Formula una protesta institucional proporcionada ante una vulneración de protocolo."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "prompt": "Negocia la secuencia de concesiones cuando existe desconfianza recíproca."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "prompt": "Distingue entre reconocimiento simbólico y reparación efectiva en un proceso de reconciliación."
+      },
+      {
+        "topic": "اللغة والترجمة",
+        "prompt": "Propón dos traducciones de «sobremesa» para contextos diferentes y explica qué se pierde."
+      },
+      {
+        "topic": "اللغة والترجمة",
+        "prompt": "Analiza cómo traducirías un juego de palabras sin sacrificar su función humorística."
+      },
+      {
+        "topic": "اللغة والترجمة",
+        "prompt": "Explica por qué un equivalente de diccionario puede ser inadecuado en un contrato."
+      },
+      {
+        "topic": "اللغة والترجمة",
+        "prompt": "Adapta un refrán a un interlocutor extranjero sin inventar equivalencias culturales."
+      },
+      {
+        "topic": "اللغة والترجمة",
+        "prompt": "Distingue entre fidelidad semántica y fidelidad estilística mediante un ejemplo."
+      },
+      {
+        "topic": "اللغة والترجمة",
+        "prompt": "Reformula una expresión arcaica para lectores actuales manteniendo su fuerza retórica."
+      },
+      {
+        "topic": "اللغة والترجمة",
+        "prompt": "Explica cómo el orden informativo de una oración condiciona su traducción."
+      },
+      {
+        "topic": "اللغة والترجمة",
+        "prompt": "Propón soluciones para una ambigüedad intencionada que el idioma de destino no reproduce."
+      },
+      {
+        "topic": "اللغة والترجمة",
+        "prompt": "Compara el efecto de «quizá» y «acaso» en registros distintos."
+      },
+      {
+        "topic": "اللغة والترجمة",
+        "prompt": "Justifica cuándo conservarías un término extranjero en lugar de traducirlo."
+      },
+      {
+        "topic": "الخطاب الأكاديمي",
+        "prompt": "Delimita las condiciones de validez de una tesis sin introducir excepciones ad hoc."
+      },
+      {
+        "topic": "الخطاب الأكاديمي",
+        "prompt": "Explica por qué un modelo explicativo elegante puede carecer de poder predictivo."
+      },
+      {
+        "topic": "الخطاب الأكاديمي",
+        "prompt": "Examina si una controversia teórica obedece a datos discrepantes o a criterios epistemológicos distintos."
+      },
+      {
+        "topic": "الخطاب الأكاديمي",
+        "prompt": "Evalúa el alcance de una objeción que cuestiona los fundamentos de una disciplina."
+      },
+      {
+        "topic": "الخطاب الأكاديمي",
+        "prompt": "Reconcilia el valor heurístico de una simplificación con sus limitaciones explicativas."
+      },
+      {
+        "topic": "الخطاب الأكاديمي",
+        "prompt": "Discute la circularidad de una definición que emplea el fenómeno que pretende explicar."
+      },
+      {
+        "topic": "الخطاب الأكاديمي",
+        "prompt": "Formula un contraejemplo que obligue a revisar una generalización sin desechar todos sus casos."
+      },
+      {
+        "topic": "الخطاب الأكاديمي",
+        "prompt": "Explica cuándo la parsimonia teórica puede resultar contraproducente."
+      },
+      {
+        "topic": "الخطاب الأكاديمي",
+        "prompt": "Distingue entre la genealogía histórica de una idea y la justificación de su validez."
+      },
+      {
+        "topic": "الخطاب الأكاديمي",
+        "prompt": "Defiende una síntesis interdisciplinaria evitando equivalencias conceptuales precipitadas."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "prompt": "Describe una situación donde «tirar la toalla» y «dar un paso atrás» tengan implicaciones distintas."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "prompt": "Usa «poner el dedo en la llaga» en una crítica que no resulte gratuitamente ofensiva."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "prompt": "Explica por qué acusar a alguien de «arrimar el ascua a su sardina» atribuye una intención interesada."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "prompt": "Narra una decisión difícil utilizando «hacer de tripas corazón» de manera natural."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "prompt": "Distingue «poner en tela de juicio» de «dar por sentado» al valorar una afirmación."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "prompt": "Responde a una oferta sospechosa usando «dar gato por liebre» sin afirmar un fraude no comprobado."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "prompt": "Construye una anécdota que ilustre «buscar tres pies al gato»."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "prompt": "Explica cuándo «dar carta blanca» puede convertirse en una delegación imprudente."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "prompt": "Narra un fracaso colectivo incorporando «dar al traste con» en su contexto adecuado."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "prompt": "Explica qué matiz introduce «no dar puntada sin hilo» al describir a una persona calculadora."
+      },
+      {
+        "topic": "القضايا المركبة",
+        "prompt": "Examina cómo una política aparentemente neutral puede consolidar asimetrías de poder preexistentes."
+      },
+      {
+        "topic": "القضايا المركبة",
+        "prompt": "Argumenta sobre la tensión entre justicia retrospectiva y estabilidad de expectativas legítimas."
+      },
+      {
+        "topic": "القضايا المركبة",
+        "prompt": "Distingue una crítica al sistema de una impugnación de la legitimidad de todas sus instituciones."
+      },
+      {
+        "topic": "القضايا المركبة",
+        "prompt": "Analiza los límites de cuantificar el valor de bienes que carecen de precio de mercado."
+      },
+      {
+        "topic": "القضايا المركبة",
+        "prompt": "Defiende un criterio de responsabilidad que tenga en cuenta efectos emergentes no intencionados."
+      },
+      {
+        "topic": "القضايا المركبة",
+        "prompt": "Examina si la pluralidad de perspectivas obliga necesariamente al relativismo."
+      },
+      {
+        "topic": "القضايا المركبة",
+        "prompt": "Discute cuándo una excepción repetida erosiona el sentido mismo de una regla."
+      },
+      {
+        "topic": "القضايا المركبة",
+        "prompt": "Evalúa el riesgo de que una solución técnicamente óptima oculte una decisión de valores."
+      },
+      {
+        "topic": "القضايا المركبة",
+        "prompt": "Explica por qué una compensación económica puede ser insuficiente ante determinados daños simbólicos."
+      },
+      {
+        "topic": "القضايا المركبة",
+        "prompt": "Formula un argumento contra la identificación automática del disenso con deslealtad."
+      },
+      {
+        "topic": "الارتجال والتواصل الدقيق",
+        "prompt": "Convierte una explicación técnica de un minuto en una metáfora breve y señala sus límites."
+      },
+      {
+        "topic": "الارتجال والتواصل الدقيق",
+        "prompt": "Improvisa una respuesta ante una pregunta que exige revelar información confidencial."
+      },
+      {
+        "topic": "الارتجال والتواصل الدقيق",
+        "prompt": "Corrige públicamente una atribución falsa de palabras sin agravar un conflicto."
+      },
+      {
+        "topic": "الارتجال والتواصل الدقيق",
+        "prompt": "Modera una conversación donde los interlocutores discrepan tanto en hechos como en criterios de evaluación."
+      },
+      {
+        "topic": "الارتجال والتواصل الدقيق",
+        "prompt": "Reformula un mensaje deliberadamente elusivo para hacerlo verificable sin perder cortesía."
+      },
+      {
+        "topic": "الارتجال والتواصل الدقيق",
+        "prompt": "Elabora una réplica a un elogio envenenado que evite tanto la sumisión como el enfrentamiento."
+      },
+      {
+        "topic": "الارتجال والتواصل الدقيق",
+        "prompt": "Reconoce una contradicción en tu discurso y distingue rectificación de renuncia a tus principios."
+      },
+      {
+        "topic": "الارتجال والتواصل الدقيق",
+        "prompt": "Resume una disputa compleja en tres frases sin homogeneizar las posiciones."
+      },
+      {
+        "topic": "الارتجال والتواصل الدقيق",
+        "prompt": "Improvisa una despedida institucional que reconozca un fracaso y deje abierta la cooperación."
+      },
+      {
+        "topic": "الارتجال والتواصل الدقيق",
+        "prompt": "Defiende una decisión ante un auditorio hostil y adapta el registro al pasar de la exposición al diálogo."
+      }
+    ]
+  }
+}
